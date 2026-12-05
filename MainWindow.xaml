@@ -120,7 +120,28 @@
                                 <Button Content="60/m" Command="{Binding SetPresetRateCommand}" CommandParameter="60" Style="{StaticResource AlchemyButton}" Padding="6,3" Margin="0,0,4,0"/>
                                 <Button Content="2x Mach" Command="{Binding MatchFinalMachinesCommand}" CommandParameter="2" Style="{StaticResource AlchemyButton}" Padding="6,3"/>
                             </StackPanel>
-                            <TextBlock Text="LOGISTICS (LVL 0)" Foreground="{StaticResource AccentGoldBrush}" FontWeight="Bold" FontSize="11" Margin="0,0,0,4"/>
+                                                <TextBlock Text="RESEARCH LEVELS" Foreground="{StaticResource AccentGoldBrush}" FontWeight="Bold" FontSize="11" Margin="0,6,0,4"/>
+                    <Grid Margin="0,0,0,6">
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Grid.Column="0" Orientation="Horizontal" Margin="0,0,4,4">
+                            <TextBlock Text="Logistics:" Foreground="#94A3B8" FontSize="10" Width="54" VerticalAlignment="Center"/>
+                            <TextBox Text="{Binding LogisticsLevel, UpdateSourceTrigger=PropertyChanged}" Width="34" Padding="3,2" FontSize="11" HorizontalContentAlignment="Center"/>
+                        </StackPanel>
+                        <StackPanel Grid.Row="0" Grid.Column="1" Orientation="Horizontal" Margin="4,0,0,4">
+                            <TextBlock Text="Throwing:" Foreground="#94A3B8" FontSize="10" Width="54" VerticalAlignment="Center"/>
+                            <TextBox Text="{Binding ThrowingLevel, UpdateSourceTrigger=PropertyChanged}" Width="34" Padding="3,2" FontSize="11" HorizontalContentAlignment="Center"/>
+                        </StackPanel>
+                        <StackPanel Grid.Row="1" Grid.Column="0" Orientation="Horizontal" Margin="0,0,4,0">
+                            <TextBlock Text="Factory:" Foreground="#94A3B8" FontSize="10" Width="54" VerticalAlignment="Center"/>
+                            <TextBox Text="{Binding FactoryLevel, UpdateSourceTrigger=PropertyChanged}" Width="34" Padding="3,2" FontSize="11" HorizontalContentAlignment="Center"/>
+                        </StackPanel>
+                        <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal" Margin="4,0,0,0">
+                            <TextBlock Text="Alchemy:" Foreground="#94A3B8" FontSize="10" Width="54" VerticalAlignment="Center"/>
+                            <TextBox Text="{Binding AlchemyLevel, UpdateSourceTrigger=PropertyChanged}" Width="34" Padding="3,2" FontSize="11" HorizontalContentAlignment="Center"/>
+                        </StackPanel>
+                    </Grid>
+                    <TextBlock Text="TRANSPORT TIER" Foreground="{StaticResource AccentGoldBrush}" FontWeight="Bold" FontSize="11" Margin="0,0,0,4"/>
                             <ListBox ItemsSource="{Binding BeltOptions}" SelectedItem="{Binding SelectedBelt}" Background="#13161E" Foreground="#F3F4F6" BorderBrush="#5C4D26" Margin="0,0,0,6" Padding="2"><ListBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" Foreground="#F3F4F6" FontSize="11" Padding="4,2"/></DataTemplate></ListBox.ItemTemplate></ListBox>
                             <StackPanel Orientation="Horizontal">
                                 <Button Content="{Binding SaveButtonText}" Command="{Binding SavePresetCommand}" Style="{StaticResource AlchemyButton}" Opacity="{Binding ProFeatureOpacity}" ToolTip="Save factory presets in Supporter Pro" Margin="0,0,6,0" FontSize="11"/>
@@ -213,6 +234,8 @@
         </Grid>
     </Border>
 </Window>
+
+
 
 
 

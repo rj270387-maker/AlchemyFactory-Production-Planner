@@ -1,162 +1,2642 @@
 {
   "gameVersion": "1.1.5024",
   "transport": {
-    "belt": { "name": "Conveyor Belt", "capacityPerMin": 60.0, "type": "Solid" },
-    "catapult": { "name": "Catapult", "capacityPerMin": 60.0, "type": "Solid" },
-    "cannon": { "name": "Cannon", "capacityPerMin": 120.0, "type": "Solid" }
+    "belt": {
+      "name": "Conveyor Belt",
+      "capacityPerMin": 60.0,
+      "type": "Solid"
+    },
+    "catapult": {
+      "name": "Catapult",
+      "capacityPerMin": 60.0,
+      "type": "Solid"
+    },
+    "cannon": {
+      "name": "Cannon",
+      "capacityPerMin": 120.0,
+      "type": "Solid"
+    }
   },
   "machines": {
-    "nursery": { "name": "Nursery", "powerMana": 5 },
-    "world_nursery": { "name": "World Tree Nursery", "powerMana": 40 },
-    "saw": { "name": "Table Saw", "powerMana": 6 },
-    "crusher": { "name": "Stone Crusher", "powerMana": 10 },
-    "smelter": { "name": "Iron Smelter", "powerMana": 14 },
-    "grinder": { "name": "Grinder", "powerMana": 8 },
-    "processor": { "name": "Processor", "powerMana": 10 },
-    "refiner": { "name": "Refiner", "powerMana": 16 },
-    "crucible": { "name": "Crucible", "powerMana": 12 },
-    "kiln": { "name": "Kiln", "powerMana": 12 },
-    "assembler": { "name": "Auto Assembler", "powerMana": 14 },
-    "adv_assembler": { "name": "Advanced Auto Assembler", "powerMana": 24 },
-    "blender": { "name": "Blender", "powerMana": 18 },
-    "adv_blender": { "name": "Advanced Blender", "powerMana": 28 },
-    "extractor": { "name": "Extractor", "powerMana": 14 },
-    "alembic": { "name": "Alembic", "powerMana": 20 },
-    "adv_alembic": { "name": "Advanced Alembic", "powerMana": 32 },
-    "athanor": { "name": "Athanor", "powerMana": 24 },
-    "adv_athanor": { "name": "Advanced Athanor", "powerMana": 36 },
-    "cauldron": { "name": "Cauldron", "powerMana": 30 },
-    "arcane_proc": { "name": "Arcane Furnace", "powerMana": 45 },
-    "brew_barrel": { "name": "Brew Barrel", "powerMana": 12 },
-    "shaper": { "name": "Shaper", "powerMana": 35 },
-    "adv_shaper": { "name": "Advanced Shaper", "powerMana": 50 },
-    "arcane_shaper": { "name": "Arcane Shaper", "powerMana": 80 }
+    "nursery": {
+      "name": "Nursery",
+      "powerMana": 5
+    },
+    "world_nursery": {
+      "name": "World Tree Nursery",
+      "powerMana": 40
+    },
+    "saw": {
+      "name": "Table Saw",
+      "powerMana": 6
+    },
+    "crusher": {
+      "name": "Stone Crusher",
+      "powerMana": 10
+    },
+    "smelter": {
+      "name": "Iron Smelter",
+      "powerMana": 14
+    },
+    "grinder": {
+      "name": "Grinder",
+      "powerMana": 8
+    },
+    "processor": {
+      "name": "Processor",
+      "powerMana": 10
+    },
+    "refiner": {
+      "name": "Refiner",
+      "powerMana": 16
+    },
+    "crucible": {
+      "name": "Crucible",
+      "powerMana": 12
+    },
+    "kiln": {
+      "name": "Kiln",
+      "powerMana": 12
+    },
+    "assembler": {
+      "name": "Auto Assembler",
+      "powerMana": 14
+    },
+    "adv_assembler": {
+      "name": "Advanced Auto Assembler",
+      "powerMana": 24
+    },
+    "blender": {
+      "name": "Blender",
+      "powerMana": 18
+    },
+    "adv_blender": {
+      "name": "Advanced Blender",
+      "powerMana": 28
+    },
+    "extractor": {
+      "name": "Extractor",
+      "powerMana": 14
+    },
+    "alembic": {
+      "name": "Alembic",
+      "powerMana": 20
+    },
+    "adv_alembic": {
+      "name": "Advanced Alembic",
+      "powerMana": 32
+    },
+    "athanor": {
+      "name": "Athanor",
+      "powerMana": 24
+    },
+    "adv_athanor": {
+      "name": "Advanced Athanor",
+      "powerMana": 36
+    },
+    "cauldron": {
+      "name": "Cauldron",
+      "powerMana": 30
+    },
+    "arcane_proc": {
+      "name": "Arcane Furnace",
+      "powerMana": 45
+    },
+    "brew_barrel": {
+      "name": "Brew Barrel",
+      "powerMana": 12
+    },
+    "shaper": {
+      "name": "Shaper",
+      "powerMana": 35
+    },
+    "adv_shaper": {
+      "name": "Advanced Shaper",
+      "powerMana": 50
+    },
+    "arcane_shaper": {
+      "name": "Arcane Shaper",
+      "powerMana": 80
+    }
   },
   "items": [
-    { "id": "logs", "name": "Logs", "isRaw": true, "isFluid": false, "machineId": "saw", "baseRatePerMin": 30.0, "sellPrice": 1 },
-    { "id": "rotten_log", "name": "Rotten Log", "isRaw": true, "isFluid": false, "machineId": "saw", "baseRatePerMin": 30.0, "sellPrice": 1 },
-    { "id": "coal_ore", "name": "Coal Ore", "isRaw": true, "isFluid": false, "machineId": "crusher", "baseRatePerMin": 30.0, "sellPrice": 2 },
-    { "id": "limestone", "name": "Limestone", "isRaw": true, "isFluid": false, "machineId": "crusher", "baseRatePerMin": 30.0, "sellPrice": 1 },
-    { "id": "iron_ore", "name": "Iron Ore", "isRaw": true, "isFluid": false, "machineId": "smelter", "baseRatePerMin": 30.0, "sellPrice": 3 },
-    { "id": "pyrite_ore", "name": "Pyrite Ore", "isRaw": true, "isFluid": false, "machineId": "crucible", "baseRatePerMin": 20.0, "sellPrice": 4 },
-    { "id": "rock_salt", "name": "Rock Salt", "isRaw": true, "isFluid": false, "machineId": "crusher", "baseRatePerMin": 20.0, "sellPrice": 2 },
-    { "id": "copper_ore", "name": "Copper Ore", "isRaw": true, "isFluid": false, "machineId": "smelter", "baseRatePerMin": 20.0, "sellPrice": 3 },
-    { "id": "silver_ore", "name": "Silver Ore", "isRaw": true, "isFluid": false, "machineId": "smelter", "baseRatePerMin": 15.0, "sellPrice": 8 },
-    { "id": "gold_ore", "name": "Gold Ore", "isRaw": true, "isFluid": false, "machineId": "smelter", "baseRatePerMin": 10.0, "sellPrice": 15 },
-    { "id": "flax_seeds", "name": "Flax Seeds", "isRaw": true, "isFluid": false, "machineId": "nursery", "baseRatePerMin": 30.0, "sellPrice": 1 },
-    { "id": "sage_seeds", "name": "Sage Seeds", "isRaw": true, "isFluid": false, "machineId": "nursery", "baseRatePerMin": 30.0, "sellPrice": 1 },
-    { "id": "chamomile_seeds", "name": "Chamomile Seeds", "isRaw": true, "isFluid": false, "machineId": "nursery", "baseRatePerMin": 30.0, "sellPrice": 2 },
-    { "id": "redcurrant_seeds", "name": "Redcurrant Seeds", "isRaw": true, "isFluid": false, "machineId": "nursery", "baseRatePerMin": 30.0, "sellPrice": 2 },
-    { "id": "lavender_seeds", "name": "Lavender Seeds", "isRaw": true, "isFluid": false, "machineId": "nursery", "baseRatePerMin": 30.0, "sellPrice": 3 },
-    { "id": "gentian_seeds", "name": "Gentian Seeds", "isRaw": true, "isFluid": false, "machineId": "nursery", "baseRatePerMin": 30.0, "sellPrice": 4 },
-    { "id": "nutrient", "name": "Nutrient", "isRaw": true, "isFluid": true, "machineId": "world_nursery", "baseRatePerMin": 1200000.0, "sellPrice": 0 },
-    { "id": "water", "name": "Spring Water", "isRaw": true, "isFluid": true, "machineId": "extractor", "baseRatePerMin": 600.0, "sellPrice": 0 },
-    { "id": "honey", "name": "Wild Honey", "isRaw": true, "isFluid": true, "machineId": "brew_barrel", "baseRatePerMin": 120.0, "sellPrice": 4 },
-    { "id": "copper_coin", "name": "Copper Coin", "isRaw": true, "isFluid": false, "machineId": "cauldron", "baseRatePerMin": 60.0, "sellPrice": 1 },
-    { "id": "silver_coin", "name": "Silver Coin", "isRaw": true, "isFluid": false, "machineId": "cauldron", "baseRatePerMin": 60.0, "sellPrice": 100 },
-    { "id": "gold_coin", "name": "Gold Coin", "isRaw": true, "isFluid": false, "machineId": "cauldron", "baseRatePerMin": 60.0, "sellPrice": 10000 },
-    { "id": "plank", "name": "Plank", "isRaw": false, "isFluid": false, "machineId": "saw", "craftTimeSec": 400.0, "outputCount": 200, "sellPrice": 2, "inputs": [ { "itemId": "logs", "count": 1 } ] },
-    { "id": "gloom_fungus", "name": "Gloom Fungus", "isRaw": false, "isFluid": false, "machineId": "saw", "craftTimeSec": 400.0, "outputCount": 40, "sellPrice": 5, "inputs": [ { "itemId": "rotten_log", "count": 1 } ] },
-    { "id": "flax", "name": "Flax", "isRaw": false, "isFluid": false, "machineId": "nursery", "craftTimeSec": 400.0, "outputCount": 200, "sellPrice": 2, "inputs": [ { "itemId": "flax_seeds", "count": 1 } ] },
-    { "id": "sage", "name": "Sage", "isRaw": false, "isFluid": false, "machineId": "nursery", "craftTimeSec": 540.0, "outputCount": 180, "sellPrice": 3, "inputs": [ { "itemId": "sage_seeds", "count": 1 } ] },
-    { "id": "chamomile", "name": "Chamomile", "isRaw": false, "isFluid": false, "machineId": "nursery", "craftTimeSec": 1120.0, "outputCount": 140, "sellPrice": 4, "inputs": [ { "itemId": "chamomile_seeds", "count": 1 } ] },
-    { "id": "redcurrant", "name": "Redcurrant", "isRaw": false, "isFluid": false, "machineId": "nursery", "craftTimeSec": 900.0, "outputCount": 150, "sellPrice": 4, "inputs": [ { "itemId": "redcurrant_seeds", "count": 1 } ] },
-    { "id": "lavender", "name": "Lavender", "isRaw": false, "isFluid": false, "machineId": "nursery", "craftTimeSec": 1440.0, "outputCount": 120, "sellPrice": 6, "inputs": [ { "itemId": "lavender_seeds", "count": 1 } ] },
-    { "id": "gentian_nectar", "name": "Gentian Nectar", "isRaw": false, "isFluid": false, "machineId": "nursery", "craftTimeSec": 2160.0, "outputCount": 80, "sellPrice": 10, "inputs": [ { "itemId": "gentian_seeds", "count": 1 } ] },
-    { "id": "world_tree_leaf", "name": "World Tree Leaf", "isRaw": false, "isFluid": false, "machineId": "world_nursery", "craftTimeSec": 300.0, "outputCount": 99, "sellPrice": 15, "inputs": [ { "itemId": "nutrient", "count": 6000000 } ] },
-    { "id": "world_tree_core", "name": "World Tree Core", "isRaw": false, "isFluid": false, "machineId": "world_nursery", "craftTimeSec": 300.0, "outputCount": 1, "sellPrice": 120, "inputs": [ { "itemId": "nutrient", "count": 6000000 } ] },
-    { "id": "stone", "name": "Stone", "isRaw": false, "isFluid": false, "machineId": "crusher", "craftTimeSec": 450.0, "outputCount": 150, "sellPrice": 4, "inputs": [ { "itemId": "limestone", "count": 1 } ] },
-    { "id": "coal", "name": "Coal", "isRaw": false, "isFluid": false, "machineId": "crusher", "craftTimeSec": 360.0, "outputCount": 120, "sellPrice": 3, "inputs": [ { "itemId": "coal_ore", "count": 1 } ] },
-    { "id": "salt", "name": "Salt", "isRaw": false, "isFluid": false, "machineId": "crusher", "craftTimeSec": 600.0, "outputCount": 100, "sellPrice": 3, "inputs": [ { "itemId": "rock_salt", "count": 1 } ] },
-    { "id": "charcoal", "name": "Charcoal", "isRaw": false, "isFluid": false, "machineId": "crucible", "craftTimeSec": 4.0, "outputCount": 1, "sellPrice": 3, "inputs": [ { "itemId": "plank", "count": 1 } ] },
-    { "id": "coke", "name": "Coke", "isRaw": false, "isFluid": false, "machineId": "crucible", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 5, "inputs": [ { "itemId": "coal", "count": 1 } ] },
-    { "id": "quicklime", "name": "Quicklime", "isRaw": false, "isFluid": false, "machineId": "crucible", "craftTimeSec": 9.0, "outputCount": 1, "sellPrice": 6, "inputs": [ { "itemId": "stone", "count": 1 } ] },
-    { "id": "sulfur", "name": "Sulfur", "isRaw": false, "isFluid": false, "machineId": "crucible", "craftTimeSec": 960.0, "outputCount": 40, "sellPrice": 12, "inputs": [ { "itemId": "pyrite_ore", "count": 1 } ] },
-    { "id": "sand", "name": "Sand", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 12.0, "outputCount": 1, "sellPrice": 3, "inputs": [ { "itemId": "stone", "count": 1 } ] },
-    { "id": "refined_sand_1", "name": "Refined Sand 1", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 8, "inputs": [ { "itemId": "sand", "count": 2 } ] },
-    { "id": "refined_sand_2", "name": "Refined Sand 2", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 16, "inputs": [ { "itemId": "refined_sand_1", "count": 2 } ] },
-    { "id": "refined_sand_3", "name": "Refined Sand 3", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 32, "inputs": [ { "itemId": "refined_sand_2", "count": 2 } ] },
-    { "id": "refined_sand_4", "name": "Refined Sand 4", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 64, "inputs": [ { "itemId": "refined_sand_3", "count": 2 } ] },
-    { "id": "refined_sand_5", "name": "Refined Sand 5", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 128, "inputs": [ { "itemId": "refined_sand_4", "count": 2 } ] },
-    { "id": "fully_refined_sand", "name": "Fully Refined Sand", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 256, "inputs": [ { "itemId": "refined_sand_5", "count": 2 } ] },
-    { "id": "crude_shard", "name": "Crude Shard", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 504, "inputs": [ { "itemId": "fully_refined_sand", "count": 2 } ] },
-    { "id": "broken_shard", "name": "Broken Shard", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 1024, "inputs": [ { "itemId": "crude_shard", "count": 2 } ] },
-    { "id": "dull_shard", "name": "Dull Shard", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 2048, "inputs": [ { "itemId": "broken_shard", "count": 2 } ] },
-    { "id": "shattered_crystal", "name": "Shattered Crystal", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 4096, "inputs": [ { "itemId": "dull_shard", "count": 2 } ] },
-    { "id": "crude_crystal", "name": "Crude Crystal", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 8192, "inputs": [ { "itemId": "shattered_crystal", "count": 2 } ] },
-    { "id": "polished_crystal", "name": "Polished Crystal", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 16384, "inputs": [ { "itemId": "crude_crystal", "count": 2 } ] },
-    { "id": "adamant", "name": "Adamant", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 32768, "inputs": [ { "itemId": "polished_crystal", "count": 2 } ] },
-    { "id": "diamond", "name": "Diamond", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 65536, "inputs": [ { "itemId": "adamant", "count": 2 } ] },
-    { "id": "perfect_diamond", "name": "Perfect Diamond", "isRaw": false, "isFluid": false, "machineId": "refiner", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 131072, "inputs": [ { "itemId": "diamond", "count": 2 } ] },
-    { "id": "flax_fiber", "name": "Flax Fiber", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 3, "inputs": [ { "itemId": "flax", "count": 1 } ] },
-    { "id": "sage_powder", "name": "Sage Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 4, "inputs": [ { "itemId": "sage", "count": 1 } ] },
-    { "id": "chamomile_powder", "name": "Chamomile Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 5, "inputs": [ { "itemId": "chamomile", "count": 1 } ] },
-    { "id": "lavender_powder", "name": "Lavender Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 8, "inputs": [ { "itemId": "lavender", "count": 1 } ] },
-    { "id": "charcoal_powder", "name": "Charcoal Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 4.0, "outputCount": 1, "sellPrice": 4, "inputs": [ { "itemId": "charcoal", "count": 1 } ] },
-    { "id": "coke_powder", "name": "Coke Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 12.0, "outputCount": 1, "sellPrice": 7, "inputs": [ { "itemId": "coke", "count": 1 } ] },
-    { "id": "quicklime_powder", "name": "Quicklime Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 9.0, "outputCount": 1, "sellPrice": 8, "inputs": [ { "itemId": "quicklime", "count": 1 } ] },
-    { "id": "sulfur_powder", "name": "Sulfur Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 15, "inputs": [ { "itemId": "sulfur", "count": 1 } ] },
-    { "id": "salt_powder", "name": "Salt Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 4, "inputs": [ { "itemId": "salt", "count": 1 } ] },
-    { "id": "plant_ash", "name": "Plant Ash", "isRaw": false, "isFluid": false, "machineId": "crucible", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 4, "inputs": [ { "itemId": "sage", "count": 1 } ] },
-    { "id": "volcanic_ash", "name": "Volcanic Ash", "isRaw": false, "isFluid": false, "machineId": "crucible", "craftTimeSec": 12.0, "outputCount": 1, "sellPrice": 35, "inputs": [ { "itemId": "coal", "count": 2 }, { "itemId": "sulfur", "count": 1 } ] },
-    { "id": "iron_ingot", "name": "Iron Ingot", "isRaw": false, "isFluid": false, "machineId": "smelter", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 12, "inputs": [ { "itemId": "iron_ore", "count": 1 } ] },
-    { "id": "copper_ingot", "name": "Copper Ingot", "isRaw": false, "isFluid": false, "machineId": "smelter", "craftTimeSec": 8.0, "outputCount": 1, "sellPrice": 14, "inputs": [ { "itemId": "copper_ore", "count": 1 } ] },
-    { "id": "bronze_ingot", "name": "Bronze Ingot", "isRaw": false, "isFluid": false, "machineId": "smelter", "craftTimeSec": 10.0, "outputCount": 2, "sellPrice": 22, "inputs": [ { "itemId": "copper_ingot", "count": 2 }, { "itemId": "iron_ingot", "count": 1 } ] },
-    { "id": "steel_ingot", "name": "Steel Ingot", "isRaw": false, "isFluid": false, "machineId": "smelter", "craftTimeSec": 12.0, "outputCount": 1, "sellPrice": 36, "inputs": [ { "itemId": "iron_ingot", "count": 2 }, { "itemId": "coke", "count": 1 } ] },
-    { "id": "silver_ingot", "name": "Silver Ingot", "isRaw": false, "isFluid": false, "machineId": "smelter", "craftTimeSec": 15.0, "outputCount": 1, "sellPrice": 60, "inputs": [ { "itemId": "silver_ore", "count": 1 } ] },
-    { "id": "gold_ingot", "name": "Gold Ingot", "isRaw": false, "isFluid": false, "machineId": "smelter", "craftTimeSec": 20.0, "outputCount": 1, "sellPrice": 120, "inputs": [ { "itemId": "gold_ore", "count": 1 } ] },
-    { "id": "clay", "name": "Clay", "isRaw": false, "isFluid": false, "machineId": "assembler", "craftTimeSec": 4.0, "outputCount": 1, "sellPrice": 12, "inputs": [ { "itemId": "charcoal_powder", "count": 2 }, { "itemId": "sand", "count": 4 } ] },
-    { "id": "clay_powder", "name": "Clay Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 4.0, "outputCount": 1, "sellPrice": 14, "inputs": [ { "itemId": "clay", "count": 1 } ] },
-    { "id": "brick", "name": "Brick", "isRaw": false, "isFluid": false, "machineId": "kiln", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 18, "inputs": [ { "itemId": "clay", "count": 1 }, { "itemId": "coal", "count": 1 } ] },
-    { "id": "glass", "name": "Clear Glass", "isRaw": false, "isFluid": false, "machineId": "kiln", "craftTimeSec": 8.0, "outputCount": 1, "sellPrice": 16, "inputs": [ { "itemId": "sand", "count": 3 }, { "itemId": "plant_ash", "count": 1 } ] },
-    { "id": "flax_rope", "name": "Flax Rope", "isRaw": false, "isFluid": false, "machineId": "assembler", "craftTimeSec": 4.0, "outputCount": 1, "sellPrice": 8, "inputs": [ { "itemId": "flax_fiber", "count": 2 } ] },
-    { "id": "small_wooden_gear", "name": "Small Wooden Gear", "isRaw": false, "isFluid": false, "machineId": "processor", "craftTimeSec": 3.0, "outputCount": 2, "sellPrice": 6, "inputs": [ { "itemId": "plank", "count": 2 } ] },
-    { "id": "large_wooden_gear", "name": "Large Wooden Gear", "isRaw": false, "isFluid": false, "machineId": "assembler", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 14, "inputs": [ { "itemId": "plank", "count": 4 }, { "itemId": "flax_rope", "count": 1 } ] },
-    { "id": "wooden_pulley", "name": "Wooden Pulley", "isRaw": false, "isFluid": false, "machineId": "assembler", "craftTimeSec": 5.0, "outputCount": 1, "sellPrice": 16, "inputs": [ { "itemId": "small_wooden_gear", "count": 1 }, { "itemId": "flax_rope", "count": 1 } ] },
-    { "id": "iron_gear", "name": "Iron Gear", "isRaw": false, "isFluid": false, "machineId": "processor", "craftTimeSec": 5.0, "outputCount": 1, "sellPrice": 28, "inputs": [ { "itemId": "iron_ingot", "count": 2 } ] },
-    { "id": "bronze_gear", "name": "Bronze Gear", "isRaw": false, "isFluid": false, "machineId": "processor", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 48, "inputs": [ { "itemId": "bronze_ingot", "count": 2 } ] },
-    { "id": "steel_gear", "name": "Steel Gear", "isRaw": false, "isFluid": false, "machineId": "adv_assembler", "craftTimeSec": 8.0, "outputCount": 1, "sellPrice": 85, "inputs": [ { "itemId": "steel_ingot", "count": 2 } ] },
-    { "id": "silver_gear", "name": "Precision Silver Gear", "isRaw": false, "isFluid": false, "machineId": "adv_assembler", "craftTimeSec": 10.0, "outputCount": 1, "sellPrice": 145, "inputs": [ { "itemId": "silver_ingot", "count": 2 }, { "itemId": "steel_ingot", "count": 1 } ] },
-    { "id": "linseed_oil", "name": "Linseed Oil", "isRaw": false, "isFluid": true, "machineId": "extractor", "craftTimeSec": 2.0, "outputCount": 50, "sellPrice": 1, "inputs": [ { "itemId": "flax", "count": 1 } ] },
-    { "id": "fruit_wine", "name": "Fruit Wine", "isRaw": false, "isFluid": true, "machineId": "extractor", "craftTimeSec": 6.0, "outputCount": 10, "sellPrice": 2, "inputs": [ { "itemId": "redcurrant", "count": 1 } ] },
-    { "id": "limewater", "name": "Limewater", "isRaw": false, "isFluid": true, "machineId": "extractor", "craftTimeSec": 3.0, "outputCount": 30, "sellPrice": 1, "inputs": [ { "itemId": "quicklime_powder", "count": 1 } ] },
-    { "id": "brine", "name": "Brine", "isRaw": false, "isFluid": true, "machineId": "extractor", "craftTimeSec": 4.0, "outputCount": 20, "sellPrice": 1, "inputs": [ { "itemId": "salt", "count": 1 } ] },
-    { "id": "brandy", "name": "Brandy", "isRaw": false, "isFluid": true, "machineId": "alembic", "craftTimeSec": 5.0, "outputCount": 40, "sellPrice": 6, "inputs": [ { "itemId": "coke_powder", "count": 5 }, { "itemId": "fruit_wine", "count": 100 } ] },
-    { "id": "lavender_oil", "name": "Lavender Essential Oil", "isRaw": false, "isFluid": true, "machineId": "alembic", "craftTimeSec": 3.0, "outputCount": 15, "sellPrice": 18, "inputs": [ { "itemId": "lavender", "count": 3 }, { "itemId": "linseed_oil", "count": 300 } ] },
-    { "id": "aqua_vitae", "name": "Aqua Vitae", "isRaw": false, "isFluid": true, "machineId": "adv_alembic", "craftTimeSec": 8.0, "outputCount": 10, "sellPrice": 85, "inputs": [ { "itemId": "gentian_nectar", "count": 1 }, { "itemId": "world_tree_leaf", "count": 1 }, { "itemId": "brandy", "count": 200 } ] },
-    { "id": "soap", "name": "Soap", "isRaw": false, "isFluid": false, "machineId": "blender", "craftTimeSec": 3.0, "outputCount": 1, "sellPrice": 25, "inputs": [ { "itemId": "plant_ash", "count": 3 }, { "itemId": "linseed_oil", "count": 200 } ] },
-    { "id": "soap_powder", "name": "Soap Powder", "isRaw": false, "isFluid": false, "machineId": "grinder", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 28, "inputs": [ { "itemId": "soap", "count": 1 } ] },
-    { "id": "yeast_powder", "name": "Yeast Powder", "isRaw": false, "isFluid": false, "machineId": "blender", "craftTimeSec": 4.0, "outputCount": 1, "sellPrice": 40, "inputs": [ { "itemId": "soap_powder", "count": 2 }, { "itemId": "fruit_wine", "count": 40 } ] },
-    { "id": "gloom_spores", "name": "Gloom Spores", "isRaw": false, "isFluid": false, "machineId": "assembler", "craftTimeSec": 4.0, "outputCount": 1, "sellPrice": 55, "inputs": [ { "itemId": "gloom_fungus", "count": 2 }, { "itemId": "yeast_powder", "count": 1 } ] },
-    { "id": "black_powder", "name": "Black Powder", "isRaw": false, "isFluid": false, "machineId": "adv_blender", "craftTimeSec": 12.0, "outputCount": 1, "sellPrice": 90, "inputs": [ { "itemId": "sulfur_powder", "count": 1 }, { "itemId": "charcoal_powder", "count": 12 }, { "itemId": "limewater", "count": 150 } ] },
-    { "id": "basic_fertilizer", "name": "Basic Fertilizer", "isRaw": false, "isFluid": false, "machineId": "blender", "craftTimeSec": 6.0, "outputCount": 2, "sellPrice": 22, "inputs": [ { "itemId": "plant_ash", "count": 2 }, { "itemId": "quicklime_powder", "count": 2 }, { "itemId": "water", "count": 60 } ] },
-    { "id": "adv_fertilizer", "name": "Advanced Fertilizer", "isRaw": false, "isFluid": false, "machineId": "adv_blender", "craftTimeSec": 10.0, "outputCount": 2, "sellPrice": 95, "inputs": [ { "itemId": "basic_fertilizer", "count": 2 }, { "itemId": "sulfur_powder", "count": 1 }, { "itemId": "limewater", "count": 80 } ] },
-    { "id": "oblivion_essence", "name": "Oblivion Essence", "isRaw": false, "isFluid": false, "machineId": "athanor", "craftTimeSec": 8.7, "outputCount": 1, "sellPrice": 35, "inputs": [ { "itemId": "sage_seeds", "count": 1 } ] },
-    { "id": "vitality_essence", "name": "Vitality Essence", "isRaw": false, "isFluid": false, "machineId": "athanor", "craftTimeSec": 5.1, "outputCount": 1, "sellPrice": 45, "inputs": [ { "itemId": "oblivion_essence", "count": 1 } ] },
-    { "id": "unstable_catalyst", "name": "Unstable Catalyst", "isRaw": false, "isFluid": false, "machineId": "assembler", "craftTimeSec": 4.0, "outputCount": 1, "sellPrice": 120, "inputs": [ { "itemId": "chamomile_powder", "count": 2 }, { "itemId": "gloom_spores", "count": 2 } ] },
-    { "id": "fertile_catalyst", "name": "Fertile Catalyst", "isRaw": false, "isFluid": false, "machineId": "adv_blender", "craftTimeSec": 8.0, "outputCount": 1, "sellPrice": 480, "inputs": [ { "itemId": "unstable_catalyst", "count": 1 }, { "itemId": "vitality_essence", "count": 1 }, { "itemId": "lavender_oil", "count": 18 } ] },
-    { "id": "resonant_catalyst", "name": "Resonant Catalyst", "isRaw": false, "isFluid": false, "machineId": "adv_blender", "craftTimeSec": 8.0, "outputCount": 1, "sellPrice": 1500, "inputs": [ { "itemId": "fertile_catalyst", "count": 1 }, { "itemId": "volcanic_ash", "count": 1 }, { "itemId": "aqua_vitae", "count": 12 } ] },
-    { "id": "fairy_dust", "name": "Fairy Dust", "isRaw": false, "isFluid": false, "machineId": "arcane_proc", "craftTimeSec": 12.0, "outputCount": 2, "sellPrice": 160, "inputs": [ { "itemId": "world_tree_leaf", "count": 1 }, { "itemId": "chamomile_powder", "count": 4 } ] },
-    { "id": "eternal_catalyst", "name": "Eternal Catalyst", "isRaw": false, "isFluid": false, "machineId": "adv_athanor", "craftTimeSec": 20.0, "outputCount": 1, "sellPrice": 3800, "inputs": [ { "itemId": "resonant_catalyst", "count": 1 }, { "itemId": "world_tree_leaf", "count": 2 }, { "itemId": "fairy_dust", "count": 2 } ] },
-    { "id": "healing_potion", "name": "Healing Potion", "isRaw": false, "isFluid": false, "machineId": "assembler", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 50, "inputs": [ { "itemId": "sage_powder", "count": 6 }, { "itemId": "flax_fiber", "count": 6 } ] },
-    { "id": "vitality_potion", "name": "Vitality Potion", "isRaw": false, "isFluid": false, "machineId": "blender", "craftTimeSec": 8.0, "outputCount": 1, "sellPrice": 140, "inputs": [ { "itemId": "quicklime_powder", "count": 4 }, { "itemId": "fruit_wine", "count": 80 } ] },
-    { "id": "transformation_potion", "name": "Transformation Potion", "isRaw": false, "isFluid": false, "machineId": "assembler", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 110, "inputs": [ { "itemId": "coke_powder", "count": 2 }, { "itemId": "gloom_spores", "count": 1 } ] },
-    { "id": "growth_potion", "name": "Growth Potion", "isRaw": false, "isFluid": false, "machineId": "adv_blender", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 260, "inputs": [ { "itemId": "chamomile_powder", "count": 2 }, { "itemId": "clay_powder", "count": 6 }, { "itemId": "brine", "count": 80 } ] },
-    { "id": "blast_potion", "name": "Blast Potion", "isRaw": false, "isFluid": false, "machineId": "adv_blender", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 620, "inputs": [ { "itemId": "oblivion_essence", "count": 1 }, { "itemId": "black_powder", "count": 1 }, { "itemId": "brandy", "count": 40 } ] },
-    { "id": "panacea_potion", "name": "Panacea Potion", "isRaw": false, "isFluid": false, "machineId": "adv_blender", "craftTimeSec": 6.0, "outputCount": 1, "sellPrice": 4200, "inputs": [ { "itemId": "fertile_catalyst", "count": 3 }, { "itemId": "blast_potion", "count": 3 }, { "itemId": "aqua_vitae", "count": 12 } ] },
-    { "id": "malt", "name": "Roasted Malt", "isRaw": false, "isFluid": false, "machineId": "kiln", "craftTimeSec": 6.0, "outputCount": 2, "sellPrice": 5, "inputs": [ { "itemId": "flax_seeds", "count": 2 } ] },
-    { "id": "mead", "name": "Mead", "isRaw": false, "isFluid": true, "machineId": "brew_barrel", "craftTimeSec": 10.0, "outputCount": 50, "sellPrice": 8, "inputs": [ { "itemId": "honey", "count": 40 }, { "itemId": "water", "count": 100 }, { "itemId": "yeast_powder", "count": 1 } ] },
-    { "id": "herbal_ale", "name": "Herbal Ale", "isRaw": false, "isFluid": true, "machineId": "brew_barrel", "craftTimeSec": 12.0, "outputCount": 60, "sellPrice": 12, "inputs": [ { "itemId": "malt", "count": 2 }, { "itemId": "sage", "count": 2 }, { "itemId": "water", "count": 120 } ] },
-    { "id": "whispering_fields", "name": "Whispering Fields", "isRaw": false, "isFluid": false, "machineId": "brew_barrel", "craftTimeSec": 15.0, "outputCount": 1, "sellPrice": 180, "inputs": [ { "itemId": "chamomile", "count": 3 }, { "itemId": "lavender", "count": 2 }, { "itemId": "mead", "count": 100 } ] },
-    { "id": "golden_nectar", "name": "Golden Nectar", "isRaw": false, "isFluid": false, "machineId": "brew_barrel", "craftTimeSec": 18.0, "outputCount": 1, "sellPrice": 320, "inputs": [ { "itemId": "gentian_nectar", "count": 1 }, { "itemId": "honey", "count": 80 }, { "itemId": "brandy", "count": 60 } ] },
-    { "id": "sunlit_draught", "name": "Sunlit Draught", "isRaw": false, "isFluid": false, "machineId": "brew_barrel", "craftTimeSec": 20.0, "outputCount": 1, "sellPrice": 540, "inputs": [ { "itemId": "herbal_ale", "count": 120 }, { "itemId": "lavender_oil", "count": 15 }, { "itemId": "vitality_essence", "count": 1 } ] },
-    { "id": "jupiter", "name": "Jupiter", "isRaw": false, "isFluid": false, "machineId": "shaper", "craftTimeSec": 30.0, "outputCount": 1, "sellPrice": 4800, "inputs": [ { "itemId": "plank", "count": 1200 }, { "itemId": "small_wooden_gear", "count": 1800 }, { "itemId": "wooden_pulley", "count": 600 } ] },
-    { "id": "relic_sol", "name": "Relic of Sol", "isRaw": false, "isFluid": false, "machineId": "adv_shaper", "craftTimeSec": 45.0, "outputCount": 1, "sellPrice": 12500, "inputs": [ { "itemId": "gold_ingot", "count": 20 }, { "itemId": "silver_gear", "count": 10 }, { "itemId": "perfect_diamond", "count": 1 } ] },
-    { "id": "philosophers_stone", "name": "Philosopher's Stone", "isRaw": false, "isFluid": false, "machineId": "cauldron", "craftTimeSec": 60.0, "outputCount": 1, "sellPrice": 250000, "inputs": [ { "itemId": "eternal_catalyst", "count": 2 }, { "itemId": "jupiter", "count": 1 }, { "itemId": "relic_sol", "count": 1 }, { "itemId": "perfect_diamond", "count": 2 } ] }
+    {
+      "id": "logs",
+      "name": "Logs",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "saw",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 1
+    },
+    {
+      "id": "rotten_log",
+      "name": "Rotten Log",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "saw",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 1
+    },
+    {
+      "id": "coal_ore",
+      "name": "Coal Ore",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "crusher",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 2
+    },
+    {
+      "id": "limestone",
+      "name": "Limestone",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "crusher",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 1
+    },
+    {
+      "id": "iron_ore",
+      "name": "Iron Ore",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "smelter",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 3
+    },
+    {
+      "id": "pyrite_ore",
+      "name": "Pyrite Ore",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "crucible",
+      "baseRatePerMin": 20.0,
+      "sellPrice": 4
+    },
+    {
+      "id": "rock_salt",
+      "name": "Rock Salt",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "crusher",
+      "baseRatePerMin": 20.0,
+      "sellPrice": 2
+    },
+    {
+      "id": "copper_ore",
+      "name": "Copper Ore",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "smelter",
+      "baseRatePerMin": 20.0,
+      "sellPrice": 3
+    },
+    {
+      "id": "silver_ore",
+      "name": "Silver Ore",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "smelter",
+      "baseRatePerMin": 15.0,
+      "sellPrice": 8
+    },
+    {
+      "id": "gold_ore",
+      "name": "Gold Ore",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "smelter",
+      "baseRatePerMin": 10.0,
+      "sellPrice": 15
+    },
+    {
+      "id": "flax_seeds",
+      "name": "Flax Seeds",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "nursery",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 1
+    },
+    {
+      "id": "sage_seeds",
+      "name": "Sage Seeds",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "nursery",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 1
+    },
+    {
+      "id": "chamomile_seeds",
+      "name": "Chamomile Seeds",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "nursery",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 2
+    },
+    {
+      "id": "redcurrant_seeds",
+      "name": "Redcurrant Seeds",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "nursery",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 2
+    },
+    {
+      "id": "lavender_seeds",
+      "name": "Lavender Seeds",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "nursery",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 3
+    },
+    {
+      "id": "gentian_seeds",
+      "name": "Gentian Seeds",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "nursery",
+      "baseRatePerMin": 30.0,
+      "sellPrice": 4
+    },
+    {
+      "id": "nutrient",
+      "name": "Nutrient",
+      "isRaw": true,
+      "isFluid": true,
+      "machineId": "world_nursery",
+      "baseRatePerMin": 1200000.0,
+      "sellPrice": 0
+    },
+    {
+      "id": "water",
+      "name": "Spring Water",
+      "isRaw": true,
+      "isFluid": true,
+      "machineId": "extractor",
+      "baseRatePerMin": 600.0,
+      "sellPrice": 0
+    },
+    {
+      "id": "honey",
+      "name": "Wild Honey",
+      "isRaw": true,
+      "isFluid": true,
+      "machineId": "brew_barrel",
+      "baseRatePerMin": 120.0,
+      "sellPrice": 4
+    },
+    {
+      "id": "copper_coin",
+      "name": "Copper Coin",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "cauldron",
+      "baseRatePerMin": 60.0,
+      "sellPrice": 1
+    },
+    {
+      "id": "silver_coin",
+      "name": "Silver Coin",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "cauldron",
+      "baseRatePerMin": 60.0,
+      "sellPrice": 100
+    },
+    {
+      "id": "gold_coin",
+      "name": "Gold Coin",
+      "isRaw": true,
+      "isFluid": false,
+      "machineId": "cauldron",
+      "baseRatePerMin": 60.0,
+      "sellPrice": 10000
+    },
+    {
+      "id": "plank",
+      "name": "Plank",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "saw",
+      "craftTimeSec": 400.0,
+      "outputCount": 200,
+      "sellPrice": 2,
+      "inputs": [
+        {
+          "itemId": "logs",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gloom_fungus",
+      "name": "Gloom Fungus",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "saw",
+      "craftTimeSec": 400.0,
+      "outputCount": 40,
+      "sellPrice": 5,
+      "inputs": [
+        {
+          "itemId": "rotten_log",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "flax",
+      "name": "Flax",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "nursery",
+      "craftTimeSec": 400.0,
+      "outputCount": 200,
+      "sellPrice": 2,
+      "inputs": [
+        {
+          "itemId": "flax_seeds",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "nursery",
+      "craftTimeSec": 540.0,
+      "outputCount": 180,
+      "sellPrice": 3,
+      "inputs": [
+        {
+          "itemId": "sage_seeds",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "chamomile",
+      "name": "Chamomile",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "nursery",
+      "craftTimeSec": 1120.0,
+      "outputCount": 140,
+      "sellPrice": 4,
+      "inputs": [
+        {
+          "itemId": "chamomile_seeds",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "redcurrant",
+      "name": "Redcurrant",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "nursery",
+      "craftTimeSec": 900.0,
+      "outputCount": 150,
+      "sellPrice": 4,
+      "inputs": [
+        {
+          "itemId": "redcurrant_seeds",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "nursery",
+      "craftTimeSec": 1440.0,
+      "outputCount": 120,
+      "sellPrice": 6,
+      "inputs": [
+        {
+          "itemId": "lavender_seeds",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gentian_nectar",
+      "name": "Gentian Nectar",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "nursery",
+      "craftTimeSec": 2160.0,
+      "outputCount": 80,
+      "sellPrice": 10,
+      "inputs": [
+        {
+          "itemId": "gentian_seeds",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "world_tree_leaf",
+      "name": "World Tree Leaf",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "world_nursery",
+      "craftTimeSec": 300.0,
+      "outputCount": 99,
+      "sellPrice": 15,
+      "inputs": [
+        {
+          "itemId": "nutrient",
+          "count": 6000000
+        }
+      ]
+    },
+    {
+      "id": "world_tree_core",
+      "name": "World Tree Core",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "world_nursery",
+      "craftTimeSec": 300.0,
+      "outputCount": 1,
+      "sellPrice": 120,
+      "inputs": [
+        {
+          "itemId": "nutrient",
+          "count": 6000000
+        }
+      ]
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "crusher",
+      "craftTimeSec": 450.0,
+      "outputCount": 150,
+      "sellPrice": 4,
+      "inputs": [
+        {
+          "itemId": "limestone",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "crusher",
+      "craftTimeSec": 360.0,
+      "outputCount": 120,
+      "sellPrice": 3,
+      "inputs": [
+        {
+          "itemId": "coal_ore",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "crusher",
+      "craftTimeSec": 600.0,
+      "outputCount": 100,
+      "sellPrice": 3,
+      "inputs": [
+        {
+          "itemId": "rock_salt",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "crucible",
+      "craftTimeSec": 4.0,
+      "outputCount": 1,
+      "sellPrice": 3,
+      "inputs": [
+        {
+          "itemId": "plank",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "coke",
+      "name": "Coke",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "crucible",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 5,
+      "inputs": [
+        {
+          "itemId": "coal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "quicklime",
+      "name": "Quicklime",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "crucible",
+      "craftTimeSec": 9.0,
+      "outputCount": 1,
+      "sellPrice": 6,
+      "inputs": [
+        {
+          "itemId": "stone",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "sulfur",
+      "name": "Sulfur",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "crucible",
+      "craftTimeSec": 960.0,
+      "outputCount": 40,
+      "sellPrice": 12,
+      "inputs": [
+        {
+          "itemId": "pyrite_ore",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 12.0,
+      "outputCount": 1,
+      "sellPrice": 3,
+      "inputs": [
+        {
+          "itemId": "stone",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "refined_sand_1",
+      "name": "Refined Sand 1",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 8,
+      "inputs": [
+        {
+          "itemId": "sand",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "refined_sand_2",
+      "name": "Refined Sand 2",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 16,
+      "inputs": [
+        {
+          "itemId": "refined_sand_1",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "refined_sand_3",
+      "name": "Refined Sand 3",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 32,
+      "inputs": [
+        {
+          "itemId": "refined_sand_2",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "refined_sand_4",
+      "name": "Refined Sand 4",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 64,
+      "inputs": [
+        {
+          "itemId": "refined_sand_3",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "refined_sand_5",
+      "name": "Refined Sand 5",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 128,
+      "inputs": [
+        {
+          "itemId": "refined_sand_4",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "fully_refined_sand",
+      "name": "Fully Refined Sand",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 256,
+      "inputs": [
+        {
+          "itemId": "refined_sand_5",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "crude_shard",
+      "name": "Crude Shard",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 504,
+      "inputs": [
+        {
+          "itemId": "fully_refined_sand",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "broken_shard",
+      "name": "Broken Shard",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 1024,
+      "inputs": [
+        {
+          "itemId": "crude_shard",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "dull_shard",
+      "name": "Dull Shard",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 2048,
+      "inputs": [
+        {
+          "itemId": "broken_shard",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "shattered_crystal",
+      "name": "Shattered Crystal",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 4096,
+      "inputs": [
+        {
+          "itemId": "dull_shard",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "crude_crystal",
+      "name": "Crude Crystal",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 8192,
+      "inputs": [
+        {
+          "itemId": "shattered_crystal",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "polished_crystal",
+      "name": "Polished Crystal",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 16384,
+      "inputs": [
+        {
+          "itemId": "crude_crystal",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "adamant",
+      "name": "Adamant",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 32768,
+      "inputs": [
+        {
+          "itemId": "polished_crystal",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 65536,
+      "inputs": [
+        {
+          "itemId": "adamant",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "perfect_diamond",
+      "name": "Perfect Diamond",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "refiner",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 131072,
+      "inputs": [
+        {
+          "itemId": "diamond",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "flax_fiber",
+      "name": "Flax Fiber",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 3,
+      "inputs": [
+        {
+          "itemId": "flax",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "sage_powder",
+      "name": "Sage Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 4,
+      "inputs": [
+        {
+          "itemId": "sage",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "chamomile_powder",
+      "name": "Chamomile Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 5,
+      "inputs": [
+        {
+          "itemId": "chamomile",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "lavender_powder",
+      "name": "Lavender Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 8,
+      "inputs": [
+        {
+          "itemId": "lavender",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "charcoal_powder",
+      "name": "Charcoal Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 4.0,
+      "outputCount": 1,
+      "sellPrice": 4,
+      "inputs": [
+        {
+          "itemId": "charcoal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "coke_powder",
+      "name": "Coke Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 12.0,
+      "outputCount": 1,
+      "sellPrice": 7,
+      "inputs": [
+        {
+          "itemId": "coke",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "quicklime_powder",
+      "name": "Quicklime Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 9.0,
+      "outputCount": 1,
+      "sellPrice": 8,
+      "inputs": [
+        {
+          "itemId": "quicklime",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "sulfur_powder",
+      "name": "Sulfur Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 15,
+      "inputs": [
+        {
+          "itemId": "sulfur",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "salt_powder",
+      "name": "Salt Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 4,
+      "inputs": [
+        {
+          "itemId": "salt",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "plant_ash",
+      "name": "Plant Ash",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "crucible",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 4,
+      "inputs": [
+        {
+          "itemId": "sage",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "volcanic_ash",
+      "name": "Volcanic Ash",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "crucible",
+      "craftTimeSec": 12.0,
+      "outputCount": 1,
+      "sellPrice": 35,
+      "inputs": [
+        {
+          "itemId": "coal",
+          "count": 2
+        },
+        {
+          "itemId": "sulfur",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "iron_ingot",
+      "name": "Iron Ingot",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "smelter",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 12,
+      "inputs": [
+        {
+          "itemId": "iron_ore",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "copper_ingot",
+      "name": "Copper Ingot",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "smelter",
+      "craftTimeSec": 8.0,
+      "outputCount": 1,
+      "sellPrice": 14,
+      "inputs": [
+        {
+          "itemId": "copper_ore",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "bronze_ingot",
+      "name": "Bronze Ingot",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "smelter",
+      "craftTimeSec": 10.0,
+      "outputCount": 2,
+      "sellPrice": 22,
+      "inputs": [
+        {
+          "itemId": "copper_ingot",
+          "count": 2
+        },
+        {
+          "itemId": "iron_ingot",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "steel_ingot",
+      "name": "Steel Ingot",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "smelter",
+      "craftTimeSec": 12.0,
+      "outputCount": 1,
+      "sellPrice": 36,
+      "inputs": [
+        {
+          "itemId": "iron_ingot",
+          "count": 2
+        },
+        {
+          "itemId": "coke",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "silver_ingot",
+      "name": "Silver Ingot",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "smelter",
+      "craftTimeSec": 15.0,
+      "outputCount": 1,
+      "sellPrice": 60,
+      "inputs": [
+        {
+          "itemId": "silver_ore",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gold_ingot",
+      "name": "Gold Ingot",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "smelter",
+      "craftTimeSec": 20.0,
+      "outputCount": 1,
+      "sellPrice": 120,
+      "inputs": [
+        {
+          "itemId": "gold_ore",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "assembler",
+      "craftTimeSec": 4.0,
+      "outputCount": 1,
+      "sellPrice": 12,
+      "inputs": [
+        {
+          "itemId": "charcoal_powder",
+          "count": 2
+        },
+        {
+          "itemId": "sand",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "clay_powder",
+      "name": "Clay Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 4.0,
+      "outputCount": 1,
+      "sellPrice": 14,
+      "inputs": [
+        {
+          "itemId": "clay",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "brick",
+      "name": "Brick",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "kiln",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 18,
+      "inputs": [
+        {
+          "itemId": "clay",
+          "count": 1
+        },
+        {
+          "itemId": "coal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "Clear Glass",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "kiln",
+      "craftTimeSec": 8.0,
+      "outputCount": 1,
+      "sellPrice": 16,
+      "inputs": [
+        {
+          "itemId": "sand",
+          "count": 3
+        },
+        {
+          "itemId": "plant_ash",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "flax_rope",
+      "name": "Flax Rope",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "assembler",
+      "craftTimeSec": 4.0,
+      "outputCount": 1,
+      "sellPrice": 8,
+      "inputs": [
+        {
+          "itemId": "flax_fiber",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "small_wooden_gear",
+      "name": "Small Wooden Gear",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "processor",
+      "craftTimeSec": 3.0,
+      "outputCount": 2,
+      "sellPrice": 6,
+      "inputs": [
+        {
+          "itemId": "plank",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "large_wooden_gear",
+      "name": "Large Wooden Gear",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "assembler",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 14,
+      "inputs": [
+        {
+          "itemId": "plank",
+          "count": 4
+        },
+        {
+          "itemId": "flax_rope",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "wooden_pulley",
+      "name": "Wooden Pulley",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "assembler",
+      "craftTimeSec": 5.0,
+      "outputCount": 1,
+      "sellPrice": 16,
+      "inputs": [
+        {
+          "itemId": "small_wooden_gear",
+          "count": 1
+        },
+        {
+          "itemId": "flax_rope",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "iron_gear",
+      "name": "Iron Gear",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "processor",
+      "craftTimeSec": 5.0,
+      "outputCount": 1,
+      "sellPrice": 28,
+      "inputs": [
+        {
+          "itemId": "iron_ingot",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "bronze_gear",
+      "name": "Bronze Gear",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "processor",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 48,
+      "inputs": [
+        {
+          "itemId": "bronze_ingot",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "steel_gear",
+      "name": "Steel Gear",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_assembler",
+      "craftTimeSec": 8.0,
+      "outputCount": 1,
+      "sellPrice": 85,
+      "inputs": [
+        {
+          "itemId": "steel_ingot",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "silver_gear",
+      "name": "Precision Silver Gear",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_assembler",
+      "craftTimeSec": 10.0,
+      "outputCount": 1,
+      "sellPrice": 145,
+      "inputs": [
+        {
+          "itemId": "silver_ingot",
+          "count": 2
+        },
+        {
+          "itemId": "steel_ingot",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "linseed_oil",
+      "name": "Linseed Oil",
+      "isRaw": false,
+      "isFluid": true,
+      "machineId": "extractor",
+      "craftTimeSec": 2.0,
+      "outputCount": 50,
+      "sellPrice": 1,
+      "inputs": [
+        {
+          "itemId": "flax",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "fruit_wine",
+      "name": "Fruit Wine",
+      "isRaw": false,
+      "isFluid": true,
+      "machineId": "extractor",
+      "craftTimeSec": 6.0,
+      "outputCount": 10,
+      "sellPrice": 2,
+      "inputs": [
+        {
+          "itemId": "redcurrant",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "limewater",
+      "name": "Limewater",
+      "isRaw": false,
+      "isFluid": true,
+      "machineId": "extractor",
+      "craftTimeSec": 3.0,
+      "outputCount": 30,
+      "sellPrice": 1,
+      "inputs": [
+        {
+          "itemId": "quicklime_powder",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "brine",
+      "name": "Brine",
+      "isRaw": false,
+      "isFluid": true,
+      "machineId": "extractor",
+      "craftTimeSec": 4.0,
+      "outputCount": 20,
+      "sellPrice": 1,
+      "inputs": [
+        {
+          "itemId": "salt",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "brandy",
+      "name": "Brandy",
+      "isRaw": false,
+      "isFluid": true,
+      "machineId": "alembic",
+      "craftTimeSec": 5.0,
+      "outputCount": 40,
+      "sellPrice": 6,
+      "inputs": [
+        {
+          "itemId": "coke_powder",
+          "count": 5
+        },
+        {
+          "itemId": "fruit_wine",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "lavender_oil",
+      "name": "Lavender Essential Oil",
+      "isRaw": false,
+      "isFluid": true,
+      "machineId": "alembic",
+      "craftTimeSec": 3.0,
+      "outputCount": 15,
+      "sellPrice": 18,
+      "inputs": [
+        {
+          "itemId": "lavender",
+          "count": 3
+        },
+        {
+          "itemId": "linseed_oil",
+          "count": 300
+        }
+      ]
+    },
+    {
+      "id": "aqua_vitae",
+      "name": "Aqua Vitae",
+      "isRaw": false,
+      "isFluid": true,
+      "machineId": "adv_alembic",
+      "craftTimeSec": 8.0,
+      "outputCount": 10,
+      "sellPrice": 85,
+      "inputs": [
+        {
+          "itemId": "gentian_nectar",
+          "count": 1
+        },
+        {
+          "itemId": "world_tree_leaf",
+          "count": 1
+        },
+        {
+          "itemId": "brandy",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "soap",
+      "name": "Soap",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "blender",
+      "craftTimeSec": 3.0,
+      "outputCount": 1,
+      "sellPrice": 25,
+      "inputs": [
+        {
+          "itemId": "plant_ash",
+          "count": 3
+        },
+        {
+          "itemId": "linseed_oil",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": "soap_powder",
+      "name": "Soap Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "grinder",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 28,
+      "inputs": [
+        {
+          "itemId": "soap",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "yeast_powder",
+      "name": "Yeast Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "blender",
+      "craftTimeSec": 4.0,
+      "outputCount": 1,
+      "sellPrice": 40,
+      "inputs": [
+        {
+          "itemId": "soap_powder",
+          "count": 2
+        },
+        {
+          "itemId": "fruit_wine",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "gloom_spores",
+      "name": "Gloom Spores",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "assembler",
+      "craftTimeSec": 4.0,
+      "outputCount": 1,
+      "sellPrice": 55,
+      "inputs": [
+        {
+          "itemId": "gloom_fungus",
+          "count": 2
+        },
+        {
+          "itemId": "yeast_powder",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "black_powder",
+      "name": "Black Powder",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_blender",
+      "craftTimeSec": 12.0,
+      "outputCount": 1,
+      "sellPrice": 90,
+      "inputs": [
+        {
+          "itemId": "sulfur_powder",
+          "count": 1
+        },
+        {
+          "itemId": "charcoal_powder",
+          "count": 12
+        },
+        {
+          "itemId": "limewater",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "id": "basic_fertilizer",
+      "name": "Basic Fertilizer",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "blender",
+      "craftTimeSec": 6.0,
+      "outputCount": 2,
+      "sellPrice": 22,
+      "inputs": [
+        {
+          "itemId": "plant_ash",
+          "count": 2
+        },
+        {
+          "itemId": "quicklime_powder",
+          "count": 2
+        },
+        {
+          "itemId": "water",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "adv_fertilizer",
+      "name": "Advanced Fertilizer",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_blender",
+      "craftTimeSec": 10.0,
+      "outputCount": 2,
+      "sellPrice": 95,
+      "inputs": [
+        {
+          "itemId": "basic_fertilizer",
+          "count": 2
+        },
+        {
+          "itemId": "sulfur_powder",
+          "count": 1
+        },
+        {
+          "itemId": "limewater",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "id": "oblivion_essence",
+      "name": "Oblivion Essence",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "athanor",
+      "craftTimeSec": 8.7,
+      "outputCount": 1,
+      "sellPrice": 35,
+      "inputs": [
+        {
+          "itemId": "sage_seeds",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "vitality_essence",
+      "name": "Vitality Essence",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "athanor",
+      "craftTimeSec": 5.1,
+      "outputCount": 1,
+      "sellPrice": 45,
+      "inputs": [
+        {
+          "itemId": "oblivion_essence",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "unstable_catalyst",
+      "name": "Unstable Catalyst",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "assembler",
+      "craftTimeSec": 4.0,
+      "outputCount": 1,
+      "sellPrice": 120,
+      "inputs": [
+        {
+          "itemId": "chamomile_powder",
+          "count": 2
+        },
+        {
+          "itemId": "gloom_spores",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "fertile_catalyst",
+      "name": "Fertile Catalyst",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_blender",
+      "craftTimeSec": 8.0,
+      "outputCount": 1,
+      "sellPrice": 480,
+      "inputs": [
+        {
+          "itemId": "unstable_catalyst",
+          "count": 1
+        },
+        {
+          "itemId": "vitality_essence",
+          "count": 1
+        },
+        {
+          "itemId": "lavender_oil",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "id": "resonant_catalyst",
+      "name": "Resonant Catalyst",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_blender",
+      "craftTimeSec": 8.0,
+      "outputCount": 1,
+      "sellPrice": 1500,
+      "inputs": [
+        {
+          "itemId": "fertile_catalyst",
+          "count": 1
+        },
+        {
+          "itemId": "volcanic_ash",
+          "count": 1
+        },
+        {
+          "itemId": "aqua_vitae",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "fairy_dust",
+      "name": "Fairy Dust",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "arcane_proc",
+      "craftTimeSec": 12.0,
+      "outputCount": 2,
+      "sellPrice": 160,
+      "inputs": [
+        {
+          "itemId": "world_tree_leaf",
+          "count": 1
+        },
+        {
+          "itemId": "chamomile_powder",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "eternal_catalyst",
+      "name": "Eternal Catalyst",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_athanor",
+      "craftTimeSec": 20.0,
+      "outputCount": 1,
+      "sellPrice": 3800,
+      "inputs": [
+        {
+          "itemId": "resonant_catalyst",
+          "count": 1
+        },
+        {
+          "itemId": "world_tree_leaf",
+          "count": 2
+        },
+        {
+          "itemId": "fairy_dust",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "healing_potion",
+      "name": "Healing Potion",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "assembler",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 50,
+      "inputs": [
+        {
+          "itemId": "sage_powder",
+          "count": 6
+        },
+        {
+          "itemId": "flax_fiber",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "vitality_potion",
+      "name": "Vitality Potion",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "blender",
+      "craftTimeSec": 8.0,
+      "outputCount": 1,
+      "sellPrice": 140,
+      "inputs": [
+        {
+          "itemId": "quicklime_powder",
+          "count": 4
+        },
+        {
+          "itemId": "fruit_wine",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "id": "transformation_potion",
+      "name": "Transformation Potion",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "assembler",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 110,
+      "inputs": [
+        {
+          "itemId": "coke_powder",
+          "count": 2
+        },
+        {
+          "itemId": "gloom_spores",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "growth_potion",
+      "name": "Growth Potion",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_blender",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 260,
+      "inputs": [
+        {
+          "itemId": "chamomile_powder",
+          "count": 2
+        },
+        {
+          "itemId": "clay_powder",
+          "count": 6
+        },
+        {
+          "itemId": "brine",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "id": "blast_potion",
+      "name": "Blast Potion",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_blender",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 620,
+      "inputs": [
+        {
+          "itemId": "oblivion_essence",
+          "count": 1
+        },
+        {
+          "itemId": "black_powder",
+          "count": 1
+        },
+        {
+          "itemId": "brandy",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "panacea_potion",
+      "name": "Panacea Potion",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "adv_blender",
+      "craftTimeSec": 6.0,
+      "outputCount": 1,
+      "sellPrice": 4200,
+      "inputs": [
+        {
+          "itemId": "fertile_catalyst",
+          "count": 3
+        },
+        {
+          "itemId": "blast_potion",
+          "count": 3
+        },
+        {
+          "itemId": "aqua_vitae",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "malt",
+      "name": "Roasted Malt",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "kiln",
+      "craftTimeSec": 6.0,
+      "outputCount": 2,
+      "sellPrice": 5,
+      "inputs": [
+        {
+          "itemId": "flax_seeds",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "mead",
+      "name": "Mead",
+      "isRaw": false,
+      "isFluid": true,
+      "machineId": "brew_barrel",
+      "craftTimeSec": 10.0,
+      "outputCount": 50,
+      "sellPrice": 8,
+      "inputs": [
+        {
+          "itemId": "honey",
+          "count": 40
+        },
+        {
+          "itemId": "water",
+          "count": 100
+        },
+        {
+          "itemId": "yeast_powder",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "herbal_ale",
+      "name": "Herbal Ale",
+      "isRaw": false,
+      "isFluid": true,
+      "machineId": "brew_barrel",
+      "craftTimeSec": 12.0,
+      "outputCount": 60,
+      "sellPrice": 12,
+      "inputs": [
+        {
+          "itemId": "malt",
+          "count": 2
+        },
+        {
+          "itemId": "sage",
+          "count": 2
+        },
+        {
+          "itemId": "water",
+          "count": 120
+        }
+      ]
+    },
+    {
+      "id": "whispering_fields",
+      "name": "Whispering Fields",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "brew_barrel",
+      "craftTimeSec": 15.0,
+      "outputCount": 1,
+      "sellPrice": 180,
+      "inputs": [
+        {
+          "itemId": "chamomile",
+          "count": 3
+        },
+        {
+          "itemId": "lavender",
+          "count": 2
+        },
+        {
+          "itemId": "mead",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "golden_nectar",
+      "name": "Golden Nectar",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "brew_barrel",
+      "craftTimeSec": 18.0,
+      "outputCount": 1,
+      "sellPrice": 320,
+      "inputs": [
+        {
+          "itemId": "gentian_nectar",
+          "count": 1
+        },
+        {
+          "itemId": "honey",
+          "count": 80
+        },
+        {
+          "itemId": "brandy",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "sunlit_draught",
+      "name": "Sunlit Draught",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "brew_barrel",
+      "craftTimeSec": 20.0,
+      "outputCount": 1,
+      "sellPrice": 540,
+      "inputs": [
+        {
+          "itemId": "herbal_ale",
+          "count": 120
+        },
+        {
+          "itemId": "lavender_oil",
+          "count": 15
+        },
+        {
+          "itemId": "vitality_essence",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "shaper",
+      "craftTimeSec": 30.0,
+      "outputCount": 1,
+      "sellPrice": 4800,
+      "inputs": [
+        {
+          "itemId": "plank",
+          "count": 1200
+        },
+        {
+          "itemId": "small_wooden_gear",
+          "count": 1800
+        },
+        {
+          "itemId": "wooden_pulley",
+          "count": 600
+        }
+      ]
+    },
+    {
+      "id": "philosophers_stone",
+      "name": "Philosopher's Stone",
+      "isRaw": false,
+      "isFluid": false,
+      "machineId": "cauldron",
+      "craftTimeSec": 60.0,
+      "outputCount": 1,
+      "sellPrice": 250000,
+      "inputs": [
+        {
+          "itemId": "eternal_catalyst",
+          "count": 2
+        },
+        {
+          "itemId": "jupiter",
+          "count": 1
+        },
+        {
+          "itemId": "relic_sol",
+          "count": 1
+        },
+        {
+          "itemId": "perfect_diamond",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 240,
+      "craftTimeSec": 10.0,
+      "id": "crude_gold_dust",
+      "outputCount": 1,
+      "machineId": "cauldron",
+      "name": "Crude Gold Dust",
+      "inputs": [
+        {
+          "itemId": "gold_coin",
+          "count": 1
+        },
+        {
+          "itemId": "sage",
+          "count": 1
+        },
+        {
+          "itemId": "flax",
+          "count": 1
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 480,
+      "craftTimeSec": 12.0,
+      "id": "pure_gold_dust",
+      "outputCount": 1,
+      "machineId": "refiner",
+      "name": "Pure Gold Dust",
+      "inputs": [
+        {
+          "itemId": "crude_gold_dust",
+          "count": 2
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": true,
+      "sellPrice": 8,
+      "craftTimeSec": 6.0,
+      "id": "sulfuric_acid",
+      "outputCount": 60,
+      "machineId": "alembic",
+      "name": "Sulfuric Acid",
+      "inputs": [
+        {
+          "itemId": "sulfur_powder",
+          "count": 2
+        },
+        {
+          "itemId": "water",
+          "count": 100
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": true,
+      "sellPrice": 35,
+      "craftTimeSec": 10.0,
+      "id": "quicksilver",
+      "outputCount": 50,
+      "machineId": "cauldron",
+      "name": "Quicksilver",
+      "inputs": [
+        {
+          "itemId": "vitality_essence",
+          "count": 5
+        },
+        {
+          "itemId": "sulfuric_acid",
+          "count": 100
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 180,
+      "craftTimeSec": 15.0,
+      "id": "obsidian",
+      "outputCount": 1,
+      "machineId": "crucible",
+      "name": "Obsidian",
+      "inputs": [
+        {
+          "itemId": "adamant",
+          "count": 1
+        },
+        {
+          "itemId": "coke_powder",
+          "count": 4
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 160,
+      "craftTimeSec": 8.0,
+      "id": "turquoise",
+      "outputCount": 1,
+      "machineId": "assembler",
+      "name": "Turquoise",
+      "inputs": [
+        {
+          "itemId": "healing_potion",
+          "count": 1
+        },
+        {
+          "itemId": "sand",
+          "count": 4
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 320,
+      "craftTimeSec": 12.0,
+      "id": "malachite",
+      "outputCount": 1,
+      "machineId": "athanor",
+      "name": "Malachite",
+      "inputs": [
+        {
+          "itemId": "copper_ingot",
+          "count": 2
+        },
+        {
+          "itemId": "clay_powder",
+          "count": 2
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 540,
+      "craftTimeSec": 12.0,
+      "id": "topaz",
+      "outputCount": 1,
+      "machineId": "adv_blender",
+      "name": "Topaz",
+      "inputs": [
+        {
+          "itemId": "chamomile_powder",
+          "count": 4
+        },
+        {
+          "itemId": "yeast_powder",
+          "count": 2
+        },
+        {
+          "itemId": "sulfuric_acid",
+          "count": 80
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 890,
+      "craftTimeSec": 15.0,
+      "id": "lapis_lazuli",
+      "outputCount": 1,
+      "machineId": "adv_athanor",
+      "name": "Lapis Lazuli",
+      "inputs": [
+        {
+          "itemId": "silver_ingot",
+          "count": 2
+        },
+        {
+          "itemId": "crude_shard",
+          "count": 2
+        },
+        {
+          "itemId": "gentian_nectar",
+          "count": 2
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 1150,
+      "craftTimeSec": 10.0,
+      "id": "silver_amulet",
+      "outputCount": 1,
+      "machineId": "assembler",
+      "name": "Silver Amulet",
+      "inputs": [
+        {
+          "itemId": "silver_ingot",
+          "count": 2
+        },
+        {
+          "itemId": "lapis_lazuli",
+          "count": 1
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 12,
+      "craftTimeSec": 4.0,
+      "id": "paper",
+      "outputCount": 2,
+      "machineId": "processor",
+      "name": "Paper",
+      "inputs": [
+        {
+          "itemId": "logs",
+          "count": 1
+        },
+        {
+          "itemId": "water",
+          "count": 50
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 30,
+      "craftTimeSec": 6.0,
+      "id": "linen",
+      "outputCount": 1,
+      "machineId": "assembler",
+      "name": "Linen",
+      "inputs": [
+        {
+          "itemId": "flax_fiber",
+          "count": 4
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 110,
+      "craftTimeSec": 8.0,
+      "id": "perfumed_soap",
+      "outputCount": 1,
+      "machineId": "blender",
+      "name": "Perfumed Soap",
+      "inputs": [
+        {
+          "itemId": "soap",
+          "count": 1
+        },
+        {
+          "itemId": "lavender_oil",
+          "count": 20
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 420,
+      "craftTimeSec": 12.0,
+      "id": "moonlit_soap",
+      "outputCount": 1,
+      "machineId": "adv_blender",
+      "name": "Moonlit Soap",
+      "inputs": [
+        {
+          "itemId": "perfumed_soap",
+          "count": 1
+        },
+        {
+          "itemId": "fairy_dust",
+          "count": 1
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 2200,
+      "craftTimeSec": 15.0,
+      "id": "alchemists_sign",
+      "outputCount": 1,
+      "machineId": "adv_assembler",
+      "name": "Alchemist's Sign",
+      "inputs": [
+        {
+          "itemId": "gold_ingot",
+          "count": 2
+        },
+        {
+          "itemId": "obsidian",
+          "count": 2
+        },
+        {
+          "itemId": "turquoise",
+          "count": 1
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 1850,
+      "craftTimeSec": 16.0,
+      "id": "ruby",
+      "outputCount": 1,
+      "machineId": "adv_athanor",
+      "name": "Ruby",
+      "inputs": [
+        {
+          "itemId": "polished_crystal",
+          "count": 1
+        },
+        {
+          "itemId": "pure_gold_dust",
+          "count": 1
+        },
+        {
+          "itemId": "quicksilver",
+          "count": 40
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 2400,
+      "craftTimeSec": 16.0,
+      "id": "sapphire",
+      "outputCount": 1,
+      "machineId": "adv_athanor",
+      "name": "Sapphire",
+      "inputs": [
+        {
+          "itemId": "polished_crystal",
+          "count": 1
+        },
+        {
+          "itemId": "lapis_lazuli",
+          "count": 1
+        },
+        {
+          "itemId": "aqua_vitae",
+          "count": 30
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 3200,
+      "craftTimeSec": 18.0,
+      "id": "emerald",
+      "outputCount": 1,
+      "machineId": "adv_athanor",
+      "name": "Emerald",
+      "inputs": [
+        {
+          "itemId": "adamant",
+          "count": 1
+        },
+        {
+          "itemId": "malachite",
+          "count": 2
+        },
+        {
+          "itemId": "vitality_essence",
+          "count": 2
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 14500,
+      "craftTimeSec": 25.0,
+      "id": "crown",
+      "outputCount": 1,
+      "machineId": "arcane_shaper",
+      "name": "Crown",
+      "inputs": [
+        {
+          "itemId": "gold_ingot",
+          "count": 4
+        },
+        {
+          "itemId": "ruby",
+          "count": 1
+        },
+        {
+          "itemId": "sapphire",
+          "count": 1
+        },
+        {
+          "itemId": "emerald",
+          "count": 1
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 16000,
+      "craftTimeSec": 20.0,
+      "id": "saturn",
+      "outputCount": 1,
+      "machineId": "arcane_shaper",
+      "name": "Saturn",
+      "inputs": [
+        {
+          "itemId": "jupiter",
+          "count": 1
+        },
+        {
+          "itemId": "steel_ingot",
+          "count": 4
+        },
+        {
+          "itemId": "topaz",
+          "count": 2
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 38000,
+      "craftTimeSec": 25.0,
+      "id": "mars",
+      "outputCount": 1,
+      "machineId": "arcane_shaper",
+      "name": "Mars",
+      "inputs": [
+        {
+          "itemId": "saturn",
+          "count": 1
+        },
+        {
+          "itemId": "ruby",
+          "count": 2
+        },
+        {
+          "itemId": "black_powder",
+          "count": 4
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 95000,
+      "craftTimeSec": 30.0,
+      "id": "venus",
+      "outputCount": 1,
+      "machineId": "arcane_shaper",
+      "name": "Venus",
+      "inputs": [
+        {
+          "itemId": "mars",
+          "count": 1
+        },
+        {
+          "itemId": "emerald",
+          "count": 2
+        },
+        {
+          "itemId": "perfumed_soap",
+          "count": 4
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 320000,
+      "craftTimeSec": 35.0,
+      "id": "mercury",
+      "outputCount": 1,
+      "machineId": "arcane_shaper",
+      "name": "Mercury",
+      "inputs": [
+        {
+          "itemId": "venus",
+          "count": 1
+        },
+        {
+          "itemId": "sapphire",
+          "count": 2
+        },
+        {
+          "itemId": "quicksilver",
+          "count": 200
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 1650000,
+      "craftTimeSec": 40.0,
+      "id": "luna",
+      "outputCount": 1,
+      "machineId": "arcane_shaper",
+      "name": "Luna",
+      "inputs": [
+        {
+          "itemId": "mercury",
+          "count": 1
+        },
+        {
+          "itemId": "diamond",
+          "count": 2
+        },
+        {
+          "itemId": "moonlit_soap",
+          "count": 4
+        }
+      ],
+      "isRaw": false
+    },
+    {
+      "isFluid": false,
+      "sellPrice": 4200000,
+      "craftTimeSec": 50.0,
+      "id": "sol",
+      "outputCount": 1,
+      "machineId": "arcane_shaper",
+      "name": "Sol",
+      "inputs": [
+        {
+          "itemId": "luna",
+          "count": 1
+        },
+        {
+          "itemId": "perfect_diamond",
+          "count": 1
+        },
+        {
+          "itemId": "eternal_catalyst",
+          "count": 2
+        }
+      ],
+      "isRaw": false
+    }
   ]
 }
-
-
-
-
-

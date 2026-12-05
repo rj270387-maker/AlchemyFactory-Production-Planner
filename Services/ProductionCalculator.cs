@@ -21,22 +21,42 @@ namespace AlchemyFactoryPlanner.Services
             double targetRatePerMin,
             string selectedBeltId,
             string selectedPipeId,
-            double reputationBonusPercent)
+            double reputationBonusPercent,
+            int logisticsLevel = 0,
+            int throwingLevel = 0,
+            int factoryLevel = 0,
+            int alchemyLevel = 0)
         {
             var summary = new CalculationSummary();
 
             if (!_itemLookup.TryGetValue(targetItemId, out var targetItem) || targetRatePerMin <= 0)
                 return summary;
 
-            var belt = _db.Transport.TryGetValue(selectedBeltId, out var b)
+            var baseBelt = _db.Transport.TryGetValue(selectedBeltId, out var b)
                 ? b
                 : new TransportTier { Name = "Belt T1", CapacityPerMin = 60, Type = "Solid" };
 
-            var pipe = new TransportTier { Name = "Pipe (Unlimited)", CapacityPerMin = 1000000000.0, Type = "Fluid" };
+            bool isThrower = selectedBeltId.Contains("catapult", StringComparison.OrdinalIgnoreCase)
+                          || selectedBeltId.Contains("cannon", StringComparison.OrdinalIgnoreCase);
+            double transportMult = isThrower
+                ? (1.0 + 0.25 * throwingLevel)
+                : (1.0 + 0.25 * logisticsLevel);
+
+            var belt = new TransportTier
+            {
+                Name = baseBelt.Name,
+                Type = baseBelt.Type,
+                CapacityPerMin = baseBelt.CapacityPerMin * transportMult
+            };
+
+            var pipe = new TransportTier { Name = "Pipe (Unlimited)", CapacityPerMin = 100000000.0, Type = "Fluid" };
 
             var rawTotals = new Dictionary<string, double>();
             var machineExactTotals = new Dictionary<string, double>();
             int bottlenecks = 0;
+
+            double factoryMult = 1.0 + 0.25 * factoryLevel;
+            double alchemyMult = 1.0 + 0.06 * alchemyLevel;
 
             ProductionNode BuildNode(RecipeItem item, double requiredPerMin, HashSet<string> visited)
             {
@@ -45,7 +65,10 @@ namespace AlchemyFactoryPlanner.Services
                     ? m
                     : new MachineInfo { Name = item.MachineId, PowerMana = 10 };
 
-                double ratePerMachine = item.ItemsPerMinPerMachine;
+                double skillMult = item.IsRaw ? 1.0 : factoryMult;
+                double yieldMult = (!item.IsRaw && item.MachineId == "extractor") ? alchemyMult : 1.0;
+
+                double ratePerMachine = item.ItemsPerMinPerMachine * skillMult * yieldMult;
                 double exactMachines = ratePerMachine > 0 ? requiredPerMin / ratePerMachine : 0;
 
                 var node = new ProductionNode
@@ -79,7 +102,8 @@ namespace AlchemyFactoryPlanner.Services
                 if (visited.Contains(item.Id)) return node;
                 var branchVisited = new HashSet<string>(visited) { item.Id };
 
-                double cyclesPerMin = item.OutputCount > 0 ? requiredPerMin / item.OutputCount : 0;
+                double effectiveOutput = item.OutputCount * yieldMult;
+                double cyclesPerMin = effectiveOutput > 0 ? requiredPerMin / effectiveOutput : 0;
 
                 foreach (var input in item.Inputs)
                 {
@@ -126,7 +150,7 @@ namespace AlchemyFactoryPlanner.Services
                 summary.TotalMachines.Add(new SummaryLineItem
                 {
                     Name = mInfo.Name,
-                    SubInfo = $"Exact: {kvp.Value:F2} | {ceilCount * mInfo.PowerMana:F0} Mana/s",
+                    SubInfo = $"Exact: {kvp.Value:F2} | ({ceilCount} * {mInfo.PowerMana:F0} Mana/s)",
                     ValueText = $"x{ceilCount}",
                     IsHighlight = true
                 });
@@ -143,5 +167,4 @@ namespace AlchemyFactoryPlanner.Services
         }
     }
 }
-
 
