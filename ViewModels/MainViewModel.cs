@@ -185,7 +185,7 @@ namespace AlchemyFactoryPlanner.ViewModels
             var d = new SaveFileDialog { Filter = "Preset (*.json)|*.json", FileName = $"{SelectedRecipe.Id}.json" };
             if (d.ShowDialog() == true)
             {
-                _recipeService.SavePreset(d.FileName, new FactoryPreset { PresetName = SelectedRecipe.Name, TargetItemId = SelectedRecipe.Id, TargetRatePerMin = TargetRatePerMin, SelectedBeltId = SelectedBelt?.Id ?? "beltT1", SelectedPipeId = SelectedPipe?.Id ?? "pipeT1", ReputationBonusPercent = ReputationBonus });
+                _recipeService.SavePreset(d.FileName, new FactoryPreset { PresetName = SelectedRecipe.Name, TargetItemId = SelectedRecipe.Id, TargetRatePerMin = TargetRatePerMin, SelectedBeltId = SelectedBelt?.Id ?? "belt", SelectedPipeId = SelectedPipe?.Id ?? "pipeT1", ReputationBonusPercent = ReputationBonus });
                 StatusMessage = "Preset saved!";
             }
         }
@@ -202,6 +202,7 @@ namespace AlchemyFactoryPlanner.ViewModels
         }
     }
 }
+
 
 
 

@@ -1,10 +1,9 @@
 {
   "gameVersion": "1.1.5024",
   "transport": {
-    "beltT1": { "name": "Conveyor Belt / Catapult (Lvl 0)", "capacityPerMin": 60.0, "type": "Solid" },
-    "beltT2": { "name": "Cannon / Upgraded Belt (120/m)", "capacityPerMin": 120.0, "type": "Solid" },
-    "pipeT1": { "name": "Single Pipe (600/m)", "capacityPerMin": 600.0, "type": "Fluid" },
-    "pipeT2": { "name": "Upgraded / Parallel Pipe (1500/m)", "capacityPerMin": 1500.0, "type": "Fluid" }
+    "belt": { "name": "Conveyor Belt", "capacityPerMin": 60.0, "type": "Solid" },
+    "catapult": { "name": "Catapult", "capacityPerMin": 60.0, "type": "Solid" },
+    "cannon": { "name": "Cannon", "capacityPerMin": 120.0, "type": "Solid" }
   },
   "machines": {
     "nursery": { "name": "Nursery", "powerMana": 5 },
@@ -17,8 +16,8 @@
     "refiner": { "name": "Refiner", "powerMana": 16 },
     "crucible": { "name": "Crucible", "powerMana": 12 },
     "kiln": { "name": "Kiln", "powerMana": 12 },
-    "assembler": { "name": "Assembler", "powerMana": 14 },
-    "adv_assembler": { "name": "Advanced Assembler", "powerMana": 24 },
+    "assembler": { "name": "Auto Assembler", "powerMana": 14 },
+    "adv_assembler": { "name": "Advanced Auto Assembler", "powerMana": 24 },
     "blender": { "name": "Blender", "powerMana": 18 },
     "adv_blender": { "name": "Advanced Blender", "powerMana": 28 },
     "extractor": { "name": "Extractor", "powerMana": 14 },
@@ -27,7 +26,7 @@
     "athanor": { "name": "Athanor", "powerMana": 24 },
     "adv_athanor": { "name": "Advanced Athanor", "powerMana": 36 },
     "cauldron": { "name": "Cauldron", "powerMana": 30 },
-    "arcane_proc": { "name": "Arcane Processor", "powerMana": 45 },
+    "arcane_proc": { "name": "Arcane Furnace", "powerMana": 45 },
     "brew_barrel": { "name": "Brew Barrel", "powerMana": 12 },
     "shaper": { "name": "Shaper", "powerMana": 35 },
     "adv_shaper": { "name": "Advanced Shaper", "powerMana": 50 },
@@ -156,5 +155,8 @@
     { "id": "philosophers_stone", "name": "Philosopher's Stone", "isRaw": false, "isFluid": false, "machineId": "cauldron", "craftTimeSec": 60.0, "outputCount": 1, "sellPrice": 250000, "inputs": [ { "itemId": "eternal_catalyst", "count": 2 }, { "itemId": "jupiter", "count": 1 }, { "itemId": "relic_sol", "count": 1 }, { "itemId": "perfect_diamond", "count": 2 } ] }
   ]
 }
+
+
+
 
 

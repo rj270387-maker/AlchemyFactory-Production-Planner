@@ -90,8 +90,9 @@ namespace AlchemyFactoryPlanner.Models
         public string PresetName { get; set; } = "My Alchemy Line";
         public string TargetItemId { get; set; } = string.Empty;
         public double TargetRatePerMin { get; set; } = 30.0;
-        public string SelectedBeltId { get; set; } = "beltT1";
+        public string SelectedBeltId { get; set; } = "belt";
         public string SelectedPipeId { get; set; } = "pipeT1";
         public double ReputationBonusPercent { get; set; } = 0.0;
     }
 }
+
