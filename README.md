@@ -22,13 +22,13 @@ Stop guessing Brewer-to-Crusher ratios or hunting down hidden conveyor bottlenec
 * **Trade Stall Economics:** Calculates gross gold revenue and net profit per minute factoring in your shop Reputation Bonus (%).
 * **Factory Presets (Save / Load JSON):** Export and share full production line setups.
 
-> Get the **Supporter Pro Edition** on Boosty: https://boosty.to
+> Get the **Supporter Pro Edition** on Boosty: [https://boosty.to](https://boosty.to/rjohn_dev)
 
 ---
 
 ## Installation & Usage
 
-1. Download **`AlchemyFactoryPlanner_v1.0.0_FreeDemo_win64.zip`** from the [Releases](https://github.com) tab (or Nexus Mods).
+1. Download **`AlchemyFactoryPlanner_v1.0.0_FreeDemo_win64.zip`** from the [Releases]([https://github.com](https://github.com/rj270387-maker?tab=repositories)) tab (or Nexus Mods).
 2. Extract both `AlchemyFactoryPlanner.exe` and `recipes.json` into the same folder.
 3. Run `AlchemyFactoryPlanner.exe` (standalone Windows x64 build—no separate .NET installation required).
 
