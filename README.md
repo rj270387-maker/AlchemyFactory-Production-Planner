@@ -13,7 +13,9 @@ Stop guessing Brewer-to-Crusher ratios or hunting down hidden conveyor bottlenec
 - **Belt & Pipe Bottleneck Monitor:** Flags lines exceeding T1/T2 conveyor or pipe capacity (<85% Green OK, 85–100% Yellow Near Cap, >100% Red Bottleneck alert).
 - **Factory Summary & Mana Load:** Instant totals for every building type, raw input per minute, and Mana power consumption.
 - **1-Click Build Checklist:** Copy a clean, formatted build plan straight to your clipboard.
-- **Moddable ecipes.json:** All recipes, craft times, machine outputs, and belt/pipe speeds live in an external ecipes.json next to the .exe—easy to tweak or update right after game patches.
+- **Moddable 
+recipes.json:** All recipes, craft times, machine outputs, and belt/pipe speeds live in an external 
+recipes.json next to the .exe—easy to tweak or update right after game patches.
 
 ### Supporter Pro Edition (Early Access on Boosty)
 - **In-Game Mini-Overlay (F8):** Collapses into a compact, semi-transparent Always-on-Top HUD over your game window while you build.
@@ -27,11 +29,14 @@ Stop guessing Brewer-to-Crusher ratios or hunting down hidden conveyor bottlenec
 ## Installation & Usage
 
 1. Download **AlchemyFactoryPlanner_v0.1_FreeDemo_win64.zip** from the Releases tab (or Nexus Mods).
-2. Extract both AlchemyFactoryPlanner.exe and ecipes.json into the same folder.
+2. Extract both AlchemyFactoryPlanner.exe and 
+recipes.json into the same folder.
 3. Run AlchemyFactoryPlanner.exe (standalone Windows x64 build—no separate .NET installation required).
 
-### Customizing ecipes.json
-Open ecipes.json in any text editor to adjust craft times (craftTimeSec), batch outputs (outputCount), or belt/pipe capacities (capacityPerMin) whenever a new game update drops.
+### Customizing 
+recipes.json
+Open 
+recipes.json in any text editor to adjust craft times (craftTimeSec), batch outputs (outputCount), or belt/pipe capacities (capacityPerMin) whenever a new game update drops.
 
 ---
 
