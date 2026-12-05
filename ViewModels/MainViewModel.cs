@@ -84,7 +84,7 @@ namespace AlchemyFactoryPlanner.ViewModels
         public bool HasBottlenecks => BottleneckCount > 0;
         public string BottleneckAlertText => BottleneckCount > 0
             ? $"[!] {BottleneckCount} BOTTLENECK(S) DETECTED — UPGRADE BELTS/PIPES!"
-            : "[OK] ALL CONVEYORS & PIPES BALANCED";
+            : "[OK] ALL BELTS & CANNONS BALANCED";
 
         private string _statusMessage = "Ready";
         public string StatusMessage { get => _statusMessage; set => SetProperty(ref _statusMessage, value); }
@@ -202,6 +202,7 @@ namespace AlchemyFactoryPlanner.ViewModels
         }
     }
 }
+
 
 
 

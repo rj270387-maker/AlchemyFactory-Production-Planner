@@ -120,9 +120,8 @@
                                 <Button Content="60/m" Command="{Binding SetPresetRateCommand}" CommandParameter="60" Style="{StaticResource AlchemyButton}" Padding="6,3" Margin="0,0,4,0"/>
                                 <Button Content="2x Mach" Command="{Binding MatchFinalMachinesCommand}" CommandParameter="2" Style="{StaticResource AlchemyButton}" Padding="6,3"/>
                             </StackPanel>
-                            <TextBlock Text="BELT &amp; PIPE TIER" Foreground="{StaticResource AccentGoldBrush}" FontWeight="Bold" FontSize="11" Margin="0,0,0,4"/>
+                            <TextBlock Text="BELT / CANNON TIER" Foreground="{StaticResource AccentGoldBrush}" FontWeight="Bold" FontSize="11" Margin="0,0,0,4"/>
                             <ListBox ItemsSource="{Binding BeltOptions}" SelectedItem="{Binding SelectedBelt}" Background="#13161E" Foreground="#F3F4F6" BorderBrush="#5C4D26" Margin="0,0,0,6" Padding="2"><ListBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" Foreground="#F3F4F6" FontSize="11" Padding="4,2"/></DataTemplate></ListBox.ItemTemplate></ListBox>
-                            <ListBox ItemsSource="{Binding PipeOptions}" SelectedItem="{Binding SelectedPipe}" Background="#13161E" Foreground="#F3F4F6" BorderBrush="#5C4D26" Margin="0,0,0,8" Padding="2"><ListBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding DisplayName}" Foreground="#2DD4BF" FontSize="11" Padding="4,2"/></DataTemplate></ListBox.ItemTemplate></ListBox>
                             <StackPanel Orientation="Horizontal">
                                 <Button Content="{Binding SaveButtonText}" Command="{Binding SavePresetCommand}" Style="{StaticResource AlchemyButton}" Opacity="{Binding ProFeatureOpacity}" ToolTip="Save factory presets in Supporter Pro" Margin="0,0,6,0" FontSize="11"/>
                                 <Button Content="{Binding LoadButtonText}" Command="{Binding LoadPresetCommand}" Style="{StaticResource AlchemyButton}" Opacity="{Binding ProFeatureOpacity}" ToolTip="Load factory presets in Supporter Pro" FontSize="11"/>
@@ -216,6 +215,7 @@
         </Grid>
     </Border>
 </Window>
+
 
 
 
