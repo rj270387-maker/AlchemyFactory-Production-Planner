@@ -1,0 +1,87 @@
+{
+  "gameVersion": "0.4.2-EA",
+  "transport": {
+    "beltT1": { "name": "Copper Conveyor (T1)", "capacityPerMin": 60.0, "type": "Solid" },
+    "beltT2": { "name": "Brass Gear-Belt (T2)", "capacityPerMin": 120.0, "type": "Solid" },
+    "pipeT1": { "name": "Glass Alembic Pipe (T1)", "capacityPerMin": 100.0, "type": "Fluid" },
+    "pipeT2": { "name": "Runic Brass Pipe (T2)", "capacityPerMin": 240.0, "type": "Fluid" }
+  },
+  "machines": {
+    "harvester": { "name": "Botanical Harvester", "powerMana": 5 },
+    "miner": { "name": "Crystal Quarry", "powerMana": 8 },
+    "pump": { "name": "Spring Water Pump", "powerMana": 4 },
+    "crusher": { "name": "Mortar Crusher", "powerMana": 10 },
+    "extractor": { "name": "Essence Extractor", "powerMana": 14 },
+    "distiller": { "name": "Alembic Distiller", "powerMana": 18 },
+    "brewer": { "name": "Alchemical Brewer", "powerMana": 22 },
+    "transmuter": { "name": "Arcane Transmuter", "powerMana": 45 }
+  },
+  "items": [
+    { "id": "bloodleaf", "name": "Bloodleaf Herb", "isRaw": true, "isFluid": false, "machineId": "harvester", "baseRatePerMin": 30.0, "sellPrice": 2 },
+    { "id": "moonpetal", "name": "Moonpetal Flower", "isRaw": true, "isFluid": false, "machineId": "harvester", "baseRatePerMin": 24.0, "sellPrice": 3 },
+    { "id": "sunroot", "name": "Sunroot Tuber", "isRaw": true, "isFluid": false, "machineId": "harvester", "baseRatePerMin": 20.0, "sellPrice": 4 },
+    { "id": "mana_crystal", "name": "Raw Mana Crystal", "isRaw": true, "isFluid": false, "machineId": "miner", "baseRatePerMin": 20.0, "sellPrice": 6 },
+    { "id": "sulfur_ore", "name": "Brimstone Ore", "isRaw": true, "isFluid": false, "machineId": "miner", "baseRatePerMin": 30.0, "sellPrice": 4 },
+    { "id": "pure_water", "name": "Spring Water", "isRaw": true, "isFluid": true, "machineId": "pump", "baseRatePerMin": 60.0, "sellPrice": 1 },
+    {
+      "id": "crimson_powder", "name": "Crimson Dust", "isRaw": false, "isFluid": false,
+      "machineId": "crusher", "craftTimeSec": 4.0, "outputCount": 2, "sellPrice": 6,
+      "inputs": [ { "itemId": "bloodleaf", "count": 2 } ]
+    },
+    {
+      "id": "lunar_powder", "name": "Lunar Ash", "isRaw": false, "isFluid": false,
+      "machineId": "crusher", "craftTimeSec": 5.0, "outputCount": 2, "sellPrice": 9,
+      "inputs": [ { "itemId": "moonpetal", "count": 2 } ]
+    },
+    {
+      "id": "mana_dust", "name": "Arcane Powder", "isRaw": false, "isFluid": false,
+      "machineId": "crusher", "craftTimeSec": 6.0, "outputCount": 3, "sellPrice": 12,
+      "inputs": [ { "itemId": "mana_crystal", "count": 2 } ]
+    },
+    {
+      "id": "sulfur_acid", "name": "Vitriol Acid", "isRaw": false, "isFluid": true,
+      "machineId": "distiller", "craftTimeSec": 6.0, "outputCount": 4, "sellPrice": 14,
+      "inputs": [ { "itemId": "sulfur_ore", "count": 2 }, { "itemId": "pure_water", "count": 4 } ]
+    },
+    {
+      "id": "solar_extract", "name": "Solar Essence", "isRaw": false, "isFluid": true,
+      "machineId": "extractor", "craftTimeSec": 8.0, "outputCount": 2, "sellPrice": 22,
+      "inputs": [ { "itemId": "sunroot", "count": 3 }, { "itemId": "pure_water", "count": 4 } ]
+    },
+    {
+      "id": "mana_essence", "name": "Liquid Mana", "isRaw": false, "isFluid": true,
+      "machineId": "distiller", "craftTimeSec": 5.0, "outputCount": 3, "sellPrice": 25,
+      "inputs": [ { "itemId": "mana_dust", "count": 2 }, { "itemId": "pure_water", "count": 3 } ]
+    },
+    {
+      "id": "potion_healing", "name": "Minor Healing Potion", "isRaw": false, "isFluid": false,
+      "machineId": "brewer", "craftTimeSec": 6.0, "outputCount": 2, "sellPrice": 35,
+      "inputs": [ { "itemId": "crimson_powder", "count": 3 }, { "itemId": "pure_water", "count": 4 } ]
+    },
+    {
+      "id": "potion_mana", "name": "Aether Mana Potion", "isRaw": false, "isFluid": false,
+      "machineId": "brewer", "craftTimeSec": 8.0, "outputCount": 2, "sellPrice": 58,
+      "inputs": [ { "itemId": "lunar_powder", "count": 2 }, { "itemId": "mana_essence", "count": 3 } ]
+    },
+    {
+      "id": "potion_haste", "name": "Elixir of Alacrity", "isRaw": false, "isFluid": false,
+      "machineId": "brewer", "craftTimeSec": 10.0, "outputCount": 1, "sellPrice": 95,
+      "inputs": [ { "itemId": "solar_extract", "count": 2 }, { "itemId": "crimson_powder", "count": 2 }, { "itemId": "mana_dust", "count": 2 } ]
+    },
+    {
+      "id": "greater_healing", "name": "Grand Vitality Draught", "isRaw": false, "isFluid": false,
+      "machineId": "brewer", "craftTimeSec": 12.0, "outputCount": 1, "sellPrice": 140,
+      "inputs": [ { "itemId": "potion_healing", "count": 2 }, { "itemId": "solar_extract", "count": 2 }, { "itemId": "lunar_powder", "count": 2 } ]
+    },
+    {
+      "id": "philosopher_flux", "name": "Philosopher's Flux", "isRaw": false, "isFluid": true,
+      "machineId": "transmuter", "craftTimeSec": 15.0, "outputCount": 1, "sellPrice": 280,
+      "inputs": [ { "itemId": "mana_essence", "count": 4 }, { "itemId": "sulfur_acid", "count": 3 }, { "itemId": "solar_extract", "count": 2 } ]
+    },
+    {
+      "id": "elixir_ascension", "name": "Elixir of Ascension (Endgame)", "isRaw": false, "isFluid": false,
+      "machineId": "transmuter", "craftTimeSec": 20.0, "outputCount": 1, "sellPrice": 620,
+      "inputs": [ { "itemId": "philosopher_flux", "count": 2 }, { "itemId": "potion_haste", "count": 1 }, { "itemId": "potion_mana", "count": 2 } ]
+    }
+  ]
+}
