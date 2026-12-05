@@ -142,8 +142,8 @@ namespace AlchemyFactoryPlanner.ViewModels
 
         public void Recalculate()
         {
-            if (SelectedRecipe == null || SelectedBelt == null || SelectedPipe == null) return;
-            var summary = _calculator.Calculate(SelectedRecipe.Id, TargetRatePerMin, SelectedBelt.Id, SelectedPipe.Id, ReputationBonus);
+            if (SelectedRecipe == null || SelectedBelt == null ) return;
+            var summary = _calculator.Calculate(SelectedRecipe.Id, TargetRatePerMin, SelectedBelt.Id, SelectedPipe?.Id ?? "pipe", ReputationBonus);
 
             ProductionTree.Clear();
             if (summary.RootNode != null) ProductionTree.Add(summary.RootNode);
@@ -202,6 +202,9 @@ namespace AlchemyFactoryPlanner.ViewModels
         }
     }
 }
+
+
+
 
 
 
