@@ -32,9 +32,7 @@ namespace AlchemyFactoryPlanner.Services
                 ? b
                 : new TransportTier { Name = "Belt T1", CapacityPerMin = 60, Type = "Solid" };
 
-            var pipe = _db.Transport.TryGetValue(selectedPipeId, out var p)
-                ? p
-                : new TransportTier { Name = "Pipe T1", CapacityPerMin = 100, Type = "Fluid" };
+            var pipe = new TransportTier { Name = "Pipe (Unlimited)", CapacityPerMin = 1000000000.0, Type = "Fluid" };
 
             var rawTotals = new Dictionary<string, double>();
             var machineExactTotals = new Dictionary<string, double>();
@@ -145,4 +143,5 @@ namespace AlchemyFactoryPlanner.Services
         }
     }
 }
+
 
