@@ -3,8 +3,8 @@
   "transport": {
     "beltT1": { "name": "Conveyor Belt / Catapult (Lvl 0)", "capacityPerMin": 60.0, "type": "Solid" },
     "beltT2": { "name": "Cannon / Upgraded Belt (120/m)", "capacityPerMin": 120.0, "type": "Solid" },
-    "pipeT1": { "name": "Standard Fluid Line (600/m)", "capacityPerMin": 600.0, "type": "Fluid" },
-    "pipeT2": { "name": "High-Flow Fluid Line (1500/m)", "capacityPerMin": 1500.0, "type": "Fluid" }
+    "pipeT1": { "name": "Single Pipe (600/m)", "capacityPerMin": 600.0, "type": "Fluid" },
+    "pipeT2": { "name": "Upgraded / Parallel Pipe (1500/m)", "capacityPerMin": 1500.0, "type": "Fluid" }
   },
   "machines": {
     "nursery": { "name": "Nursery", "powerMana": 5 },
@@ -156,3 +156,5 @@
     { "id": "philosophers_stone", "name": "Philosopher's Stone", "isRaw": false, "isFluid": false, "machineId": "cauldron", "craftTimeSec": 60.0, "outputCount": 1, "sellPrice": 250000, "inputs": [ { "itemId": "eternal_catalyst", "count": 2 }, { "itemId": "jupiter", "count": 1 }, { "itemId": "relic_sol", "count": 1 }, { "itemId": "perfect_diamond", "count": 2 } ] }
   ]
 }
+
+
