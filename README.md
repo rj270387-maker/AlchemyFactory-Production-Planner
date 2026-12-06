@@ -1,4 +1,4 @@
-# Alchemy Factory — Production & Ratio Planner (Overlay & Calculator)
+﻿# Alchemy Factory — Production & Ratio Planner (Overlay & Calculator)
 
 A lightweight, performance-friendly desktop calculator and in-game HUD overlay for **Alchemy Factory**, built with C# (.NET 8 / WPF) by **RJohnDev**.
 
@@ -42,4 +42,5 @@ Open `recipes.json` in any text editor to adjust craft times (`craftTimeSec`), b
 - [ ] Multi-output factory mode (calculate a full shop floor producing 3+ potions simultaneously)
 - [ ] Export / Import upgrade URL presets (`?setupgrades=...`)
 - [ ] Overlay opacity slider & custom hotkey binding
+
 
